@@ -1,0 +1,26 @@
+# Subdar
+
+> Subdar is a subscription tracker for Android. It finds recurring charges in a bank or card statement the user downloads (PDF, CSV, OFX, PayPal activity export, or a photo of a statement), reads the statement on the phone with no bank login, and reminds the user before every charge and before free trials end. No account, no ads, no analytics.
+
+Status: coming soon to Google Play (package app.subdar). No iPhone version.
+
+## Key facts
+
+- Platform: Android only.
+- No bank connection or bank login. Works with any bank or card that lets you download a statement as PDF, CSV or OFX, or show one you can photograph.
+- Statements are read on the phone and imported files are deleted after the scan. Subscriptions are stored only on the phone; there is no Subdar account or server holding them.
+- Catalog: hundreds of services; checked plan prices for popular services in the US, UK, Canada, Australia and India.
+- Reminders: up to 3 per item, free-trial reminders, cancel-by reminders for contracts with a notice period.
+- Insights: monthly and yearly totals, spending by category and tag, charge calendar, next 30 days, monthly limit.
+- Cancel help: cancel links and steps for many services, a shortcut to Google Play subscriptions, a refund request message the user sends themselves. Subdar does not cancel on the user's behalf.
+- Currencies: every currency, converted with daily European Central Bank rates plus a free community feed for the rest.
+- Pricing: free (unlimited tracking, reminders, first statement scan). Pro is yearly or lifetime via Google Play and adds a monthly scan, price-rise alerts, cancellation checks, cost per use, deep insights, a home-screen widget, attachments, CSV and .ics export. No free trial that turns into a charge.
+- Backup: encrypted backup file the user keeps and restores on a new phone.
+
+## Pages
+
+- [Home](https://subdar.app/): what Subdar does, how it works, features, pricing and FAQ
+- [Support](https://subdar.app/support): restoring Pro, cancelling, refunds, backups, deleting data
+- [Privacy policy](https://subdar.app/privacy): what stays on the phone and what Google Play and RevenueCat see
+
+Contact: support@subdar.app
