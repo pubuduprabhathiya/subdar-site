@@ -1,0 +1,49 @@
+# After each GitHub Pages deploy goes live, tell IndexNow which pages changed since the previous deploy.
+name: IndexNow
+
+on:
+  workflow_run:
+    # The built-in Pages workflow is registered as "pages-build-deployment"; its runs show "pages build and deployment".
+    workflows: ["pages-build-deployment", "pages build and deployment"]
+    types: [completed]
+
+permissions:
+  contents: read
+  actions: read
+
+concurrency:
+  group: indexnow
+  cancel-in-progress: false
+
+jobs:
+  submit:
+    if: github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.workflow_run.head_sha }}
+          fetch-depth: 0
+
+      - name: Find the previous successful deploy
+        id: prev
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CREATED: ${{ github.event.workflow_run.created_at }}
+        run: |
+          sha=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs?branch=main&status=success&per_page=50" \
+                --jq "[.workflow_runs[] | select(.path == \"dynamic/pages/pages-build-deployment\" and .created_at < \"$CREATED\")][0].head_sha // \"\"")
+          echo "sha=$sha" >> "$GITHUB_OUTPUT"
+          echo "previous deploy: ${sha:-none}"
+
+      - name: Submit changed pages
+        env:
+          PREV: ${{ steps.prev.outputs.sha }}
+          HEAD: ${{ github.event.workflow_run.head_sha }}
+        run: |
+          if [ -n "$PREV" ] && git cat-file -e "$PREV^{commit}" 2>/dev/null; then
+            python3 tools/indexnow.py --git "$PREV" "$HEAD"
+          else
+            python3 tools/indexnow.py   # no earlier deploy to compare with: submit the whole sitemap
+          fi
