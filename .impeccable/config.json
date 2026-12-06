@@ -1,0 +1,45 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "aphoristic-cadence",
+        "value": "*",
+        "files": [
+          "privacy.html"
+        ],
+        "createdAt": "2026-12-06T06:40:43.773Z",
+        "reason": "Claude: privacy policy text must stay word-for-word in line with the Play Data safety form; not editable for style"
+      },
+      {
+        "rule": "aphoristic-cadence",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-06T06:40:43.790Z",
+        "reason": "Claude: remaining hits are the privacy card headings 'No bank login' / 'No account, no ads', the app's core product facts from the store listing"
+      },
+      {
+        "rule": "radial-halo",
+        "value": "*",
+        "files": [
+          "*.html"
+        ],
+        "createdAt": "2026-12-06T06:40:48.845Z",
+        "reason": "Claude: hero mesh copies the app's store-art mesh; light mode only (display:none in dark), so the 'dark page' halo never renders"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-06T07:58:58.935Z",
+        "reason": "Claude: the planner sheet is a printed grid that fills its frame edge to edge, and the FAQ is a ruled list whose rows carry their own padding"
+      }
+    ]
+  },
+  "buildPath": "code"
+}

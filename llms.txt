@@ -23,4 +23,11 @@ Status: coming soon to Google Play (package app.subdar). No iPhone version.
 - [Support](https://subdar.app/support): restoring Pro, cancelling, refunds, backups, deleting data
 - [Privacy policy](https://subdar.app/privacy): what stays on the phone and what Google Play and RevenueCat see
 
+## Guides
+
+- [How to find forgotten subscriptions in your bank statement](https://subdar.app/guides/find-forgotten-subscriptions): download 3 months (12 for yearly renewals), look for the same merchant on the same day, decode GOOGLE * / APPLE.COM/BILL / PAYPAL * charges, check app stores and PayPal
+- [Can you track subscriptions without linking your bank?](https://subdar.app/guides/subscription-tracker-without-bank-login): bank-linked apps vs manual lists vs statement import
+- [How to cancel a subscription: 285 service guides](https://subdar.app/guides/cancel/): steps, official cancel links and statement names per service, e.g. [Netflix](https://subdar.app/guides/cancel/netflix), [Spotify](https://subdar.app/guides/cancel/spotify), [ChatGPT](https://subdar.app/guides/cancel/chatgpt)
+- [How to cancel a Google Play subscription on Android](https://subdar.app/guides/cancel-google-play-subscription): Play Store › profile › Payments & subscriptions › Subscriptions › Cancel
+
 Contact: support@subdar.app

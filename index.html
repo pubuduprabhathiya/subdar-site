@@ -6,8 +6,8 @@
 <title>Subdar: Subscription Tracker for Android, No Bank Login</title>
 <meta name="description" content="Find forgotten subscriptions in your bank statement and get reminded before every charge. Statements are read on your phone. No bank login, no account.">
 <link rel="canonical" href="https://subdar.app/">
-<meta name="theme-color" content="#f7f8fc" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0a0f1e" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14161a" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="/img/favicon-48.png" sizes="48x48" type="image/png">
 <link rel="icon" href="/img/icon.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
@@ -56,10 +56,10 @@
       "description": "Subdar is a subscription tracker for Android. It finds recurring charges in a bank or card statement you download, reads the statement on your phone with no bank login, and reminds you before every charge and before free trials end.",
       "image": "https://subdar.app/img/og.jpg",
       "screenshot": [
-        "https://subdar.app/img/1-review-1080.webp",
-        "https://subdar.app/img/2-home-1080.webp",
-        "https://subdar.app/img/4-reminders-1080.webp",
-        "https://subdar.app/img/7-cancel-1080.webp"
+        "https://subdar.app/img/screen-1-review-740.webp",
+        "https://subdar.app/img/screen-2-home-740.webp",
+        "https://subdar.app/img/screen-4-reminders-740.webp",
+        "https://subdar.app/img/screen-7-cancel-740.webp"
       ],
       "featureList": [
         "Finds recurring charges in PDF, CSV and OFX bank statements, PayPal activity exports and photos of statements",
@@ -97,213 +97,329 @@
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
+<div class="binding" aria-hidden="true"></div>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="/"><img src="/img/icon.png" width="34" height="34" alt="">Subdar</a>
+    <a class="brand" href="/"><img src="/img/icon.png" width="32" height="32" alt="">Subdar</a>
     <nav class="nav" aria-label="Main">
-      <a class="hide-sm" href="#how">How it works</a>
-      <a class="hide-sm" href="#features">Features</a>
-      <a class="hide-sm" href="#pricing">Pricing</a>
-      <a href="#faq">FAQ</a>
+      <a class="hide-sm" href="/#how">How it works</a>
+      <a class="hide-sm" href="/#pricing">Pricing</a>
+      <a href="/guides/">Guides</a>
+      <a class="hide-sm" href="/#faq">FAQ</a>
       <a href="/support">Support</a>
     </nav>
   </div>
 </header>
 
 <main id="main">
-  <div class="hero">
-    <div class="wrap">
+  <div class="hero wrap">
+    <div class="hero-top">
+      <h1>Find the subscriptions hiding in your bank statement.</h1>
       <div>
-        <h1>Find every subscription <em>hiding in your bank statement.</em></h1>
-        <p class="lead">Subdar is a subscription tracker for Android. It reads a statement you download from your bank, finds the recurring charges you forgot, and reminds you before each one, all on your phone and without ever connecting to your bank.</p>
+        <p class="lead">Subdar is a subscription tracker for Android. It reads the statement you download from your bank, circles every charge that comes back each month, and reminds you before the next one. On your phone, with no bank login.</p>
         <div class="actions">
-          <!-- At launch: make this an <a class="play" href="https://play.google.com/store/apps/details?id=app.subdar"> and change the label to "Get it on Google Play". -->
-          <div class="play" role="img" aria-label="Coming soon to Google Play">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z"/></svg>
-            <span><small>Coming soon to</small><strong>Google Play</strong></span>
-          </div>
-          <a class="btn btn-ghost" href="mailto:support@subdar.app?subject=Tell%20me%20when%20Subdar%20launches">Email me at launch</a>
+          <a class="btn btn-ink" href="mailto:support@subdar.app?subject=Tell%20me%20when%20Subdar%20launches">Email me at launch</a>
+          <!-- At launch: replace this status line with a Google Play link to https://play.google.com/store/apps/details?id=app.subdar -->
+          <span class="status"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6 3.8v16.4a.9.9 0 0 0 1.37.77l13.4-8.2a.9.9 0 0 0 0-1.54L7.37 3.03A.9.9 0 0 0 6 3.8z"/></svg>Coming soon to Google Play</span>
         </div>
-        <ul class="trust">
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>No bank login</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg>Read on your phone</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M5.6 5.6l12.8 12.8"/></svg>No account, no ads</li>
-        </ul>
       </div>
-      <img class="hero-shot" src="/img/hero-480.webp" srcset="/img/hero-480.webp 480w, /img/hero-960.webp 960w" sizes="(max-width: 860px) 90vw, 400px" width="480" height="724" fetchpriority="high" alt="Subdar's review screen after a scan: We found 12 recurring charges, about £279.40 a month, with Netflix and Spotify each seen 3 times.">
     </div>
+
+    <figure class="planner" aria-labelledby="planner-cap">
+      <p class="sr" id="planner-cap">Example planner for September to November 2026. Netflix is circled on the 2nd of each month, Spotify on the 3rd, iCloud+ on the 14th and the gym on the 21st: four charges that repeat, found in one statement.</p>
+      <div class="sheet" aria-hidden="true">
+<div class="months">
+<span class="dhead"></span>
+<span class="dhead">1</span>
+<span class="dhead">2</span>
+<span class="dhead">3</span>
+<span class="dhead">4</span>
+<span class="dhead">5</span>
+<span class="dhead">6</span>
+<span class="dhead">7</span>
+<span class="dhead">8</span>
+<span class="dhead">9</span>
+<span class="dhead">10</span>
+<span class="dhead">11</span>
+<span class="dhead">12</span>
+<span class="dhead">13</span>
+<span class="dhead">14</span>
+<span class="dhead">15</span>
+<span class="dhead">16</span>
+<span class="dhead">17</span>
+<span class="dhead">18</span>
+<span class="dhead">19</span>
+<span class="dhead">20</span>
+<span class="dhead">21</span>
+<span class="dhead">22</span>
+<span class="dhead">23</span>
+<span class="dhead">24</span>
+<span class="dhead">25</span>
+<span class="dhead">26</span>
+<span class="dhead">27</span>
+<span class="dhead">28</span>
+<span class="dhead">29</span>
+<span class="dhead">30</span>
+<span class="dhead">31</span>
+<span class="mband">Sep</span>
+<span class="day"><b>T</b></span>
+<span class="day"><b>W</b><svg class="ink mk-netflix" viewBox="0 0 40 40" style="--r:-3deg"><path pathLength="1" d="M35.5 18.8 L35.2 20.8 L34.6 22.7 L33.8 24.6 L32.9 26.4 L31.7 28.1 L30.3 29.7 L28.6 31.2 L26.5 32.5 L24.2 33.3 L21.6 33.8 L19.0 33.8 L16.5 33.3 L14.2 32.4 L12.2 31.2 L10.4 29.9 L8.8 28.4 L7.3 26.9 L6.0 25.2 L5.0 23.4 L4.1 21.4 L3.7 19.3 L3.7 17.1 L4.3 15.0 L5.5 13.0 L7.1 11.3 L9.1 10.0 L11.3 8.9 L13.6 8.2 L15.9 7.6 L18.3 7.3 L20.7 7.2 L23.1 7.2 L25.6 7.5 L28.0 8.1 L30.4 9.0 L32.4 10.4 L34.1 12.1 L35.3 14.1 L35.9 16.2 L36.1 18.4 L35.8 20.5 L35.3 22.5 L34.5 24.4 L33.6 26.3"/></svg></span>
+<span class="day"><b>T</b><svg class="ink mk-spotify" viewBox="0 0 40 40" style="--r:4deg"><path pathLength="1" d="M34.4 23.3 L33.9 25.2 L33.1 27.1 L31.9 29.0 L30.3 30.6 L28.2 31.9 L25.9 32.9 L23.4 33.4 L20.9 33.4 L18.4 33.0 L16.1 32.4 L13.9 31.6 L11.9 30.6 L10.0 29.4 L8.1 28.1 L6.5 26.6 L5.1 24.9 L4.0 23.0 L3.4 20.8 L3.4 18.7 L3.9 16.5 L5.0 14.6 L6.5 12.8 L8.2 11.3 L10.2 10.1 L12.2 9.1 L14.4 8.2 L16.6 7.4 L19.0 6.9 L21.4 6.6 L24.0 6.6 L26.6 7.1 L29.0 8.0 L31.1 9.4 L32.8 11.0 L34.0 12.9 L34.8 15.0 L35.3 17.0 L35.4 19.1 L35.3 21.1 L35.1 23.1 L34.6 25.1 L33.7 27.1 L32.5 29.0 L30.9 30.7"/></svg></span>
+<span class="day"><b>F</b></span>
+<span class="day we"><b>S</b></span>
+<span class="day we"><b>S</b></span>
+<span class="day"><b>M</b></span>
+<span class="day"><b>T</b></span>
+<span class="day"><b>W</b></span>
+<span class="day"><b>T</b></span>
+<span class="day"><b>F</b></span>
+<span class="day we"><b>S</b></span>
+<span class="day we"><b>S</b></span>
+<span class="day"><b>M</b><svg class="ink mk-icloud" viewBox="0 0 40 40" style="--r:5deg"><path pathLength="1" d="M34.0 24.5 L32.9 26.2 L31.6 27.8 L30.1 29.4 L28.4 30.8 L26.4 32.1 L24.1 33.1 L21.7 33.7 L19.1 33.8 L16.5 33.5 L14.1 32.7 L11.9 31.5 L10.1 30.1 L8.6 28.5 L7.3 26.8 L6.2 25.0 L5.3 23.1 L4.6 21.2 L4.1 19.1 L4.1 17.0 L4.6 14.8 L5.7 12.8 L7.2 11.0 L9.2 9.6 L11.4 8.5 L13.8 7.8 L16.3 7.4 L18.7 7.2 L21.1 7.3 L23.5 7.5 L25.9 7.9 L28.3 8.6 L30.6 9.6 L32.7 10.9 L34.4 12.6 L35.6 14.6 L36.3 16.8 L36.5 19.0 L36.1 21.1 L35.3 23.2 L34.3 25.1 L33.1 26.8 L31.7 28.5 L30.1 30.1 L28.3 31.5"/></svg></span>
+<span class="day"><b>T</b></span>
+<span class="day"><b>W</b></span>
+<span class="day"><b>T</b></span>
+<span class="day"><b>F</b></span>
+<span class="day we"><b>S</b></span>
+<span class="day we"><b>S</b></span>
+<span class="day"><b>M</b><svg class="ink mk-gym" viewBox="0 0 40 40" style="--r:5deg"><path pathLength="1" d="M35.4 18.6 L35.1 20.6 L34.6 22.5 L34.0 24.3 L33.1 26.1 L32.0 27.8 L30.7 29.5 L29.1 31.0 L27.1 32.3 L24.8 33.2 L22.4 33.7 L19.8 33.8 L17.4 33.4 L15.1 32.6 L13.0 31.6 L11.1 30.4 L9.4 29.0 L7.9 27.5 L6.5 26.0 L5.3 24.3 L4.4 22.4 L3.7 20.4 L3.6 18.3 L3.9 16.1 L4.8 14.1 L6.2 12.3 L7.9 10.8 L10.0 9.6 L12.2 8.7 L14.4 8.0 L16.7 7.5 L19.0 7.2 L21.4 7.1 L23.8 7.1 L26.3 7.5 L28.7 8.2 L30.9 9.3 L32.8 10.7 L34.3 12.5 L35.3 14.5 L35.9 16.6 L36.0 18.7 L35.7 20.7 L35.2 22.7 L34.5 24.6"/></svg></span>
+<span class="day"><b>T</b></span>
+<span class="day"><b>W</b></span>
+<span class="day"><b>T</b></span>
+<span class="day"><b>F</b></span>
+<span class="day we"><b>S</b></span>
+<span class="day we"><b>S</b></span>
+<span class="day"><b>M</b></span>
+<span class="day"><b>T</b></span>
+<span class="day"><b>W</b></span>
+<span class="day none"></span>
+<span class="mband">Oct</span>
+<span class="day"><b>T</b></span>
+<span class="day"><b>F</b><svg class="ink mk-netflix" viewBox="0 0 40 40" style="--r:-12deg"><path pathLength="1" d="M4.3 18.3 L4.5 16.2 L5.2 14.2 L6.4 12.3 L8.0 10.7 L10.0 9.4 L12.2 8.5 L14.5 7.9 L16.9 7.6 L19.2 7.5 L21.5 7.5 L23.8 7.8 L26.2 8.2 L28.4 8.8 L30.6 9.8 L32.6 11.2 L34.2 12.8 L35.4 14.7 L36.0 16.8 L36.2 18.9 L35.8 21.0 L35.1 22.9 L34.2 24.8 L33.0 26.5 L31.7 28.1 L30.3 29.6 L28.5 31.1 L26.6 32.3 L24.3 33.3 L21.8 33.9 L19.3 34.1 L16.7 33.8 L14.3 33.0 L12.1 31.9 L10.2 30.5 L8.6 29.0 L7.3 27.3 L6.1 25.6 L5.2 23.8 L4.4 21.8 L3.9 19.8 L3.7 17.7 L4.1 15.5 L4.9 13.5 L6.2 11.6"/></svg></span>
+<span class="day we"><b>S</b><svg class="ink mk-spotify" viewBox="0 0 40 40" style="--r:12deg"><path pathLength="1" d="M3.8 20.2 L3.8 18.1 L4.2 16.1 L5.2 14.1 L6.7 12.4 L8.5 11.0 L10.5 9.9 L12.6 9.0 L14.7 8.3 L16.9 7.7 L19.2 7.3 L21.6 7.1 L24.0 7.2 L26.4 7.6 L28.8 8.3 L30.9 9.5 L32.7 11.0 L34.0 12.8 L34.9 14.8 L35.4 16.8 L35.4 18.9 L35.2 20.8 L34.8 22.8 L34.2 24.6 L33.4 26.5 L32.3 28.3 L30.9 30.0 L29.1 31.5 L27.0 32.7 L24.6 33.6 L22.1 33.9 L19.5 33.8 L17.0 33.4 L14.7 32.5 L12.6 31.5 L10.7 30.3 L9.0 29.0 L7.4 27.5 L5.9 25.9 L4.7 24.1 L3.7 22.2 L3.2 20.1 L3.2 17.9 L3.7 15.8 L4.8 13.8"/></svg></span>
+<span class="day we"><b>S</b></span>
+<span class="day"><b>M</b></span>
+<span class="day"><b>T</b></span>
+<span class="day"><b>W</b></span>
+<span class="day"><b>T</b></span>
+<span class="day"><b>F</b></span>
+<span class="day we"><b>S</b></span>
+<span class="day we"><b>S</b></span>
+<span class="day"><b>M</b></span>
+<span class="day"><b>T</b></span>
+<span class="day"><b>W</b><svg class="ink mk-icloud" viewBox="0 0 40 40" style="--r:4deg"><path pathLength="1" d="M4.8 18.8 L4.8 16.8 L5.3 14.8 L6.1 12.8 L7.5 11.1 L9.2 9.6 L11.3 8.4 L13.7 7.7 L16.1 7.3 L18.4 7.2 L20.8 7.4 L23.0 7.7 L25.2 8.2 L27.4 8.8 L29.5 9.7 L31.6 10.8 L33.4 12.2 L34.9 13.9 L35.9 15.8 L36.5 17.9 L36.5 20.0 L36.0 22.1 L35.1 24.0 L33.9 25.7 L32.5 27.3 L31.0 28.8 L29.3 30.1 L27.5 31.4 L25.4 32.5 L23.2 33.3 L20.7 33.9 L18.2 34.0 L15.7 33.7 L13.3 32.9 L11.1 31.7 L9.3 30.3 L7.8 28.6 L6.7 26.8 L5.8 25.0 L5.1 23.1 L4.5 21.2 L4.2 19.2 L4.2 17.2 L4.6 15.1 L5.4 13.0"/></svg></span>
+<span class="day"><b>T</b></span>
+<span class="day"><b>F</b></span>
+<span class="day we"><b>S</b></span>
+<span class="day we"><b>S</b></span>
+<span class="day"><b>M</b></span>
+<span class="day"><b>T</b></span>
+<span class="day"><b>W</b><svg class="ink mk-gym" viewBox="0 0 40 40" style="--r:0deg"><path pathLength="1" d="M4.2 17.4 L4.6 15.4 L5.6 13.4 L6.9 11.7 L8.7 10.2 L10.8 9.1 L13.0 8.3 L15.3 7.8 L17.6 7.6 L19.9 7.5 L22.1 7.5 L24.4 7.8 L26.7 8.2 L29.0 8.9 L31.1 10.0 L33.0 11.4 L34.5 13.1 L35.5 15.0 L36.0 17.1 L36.0 19.1 L35.7 21.2 L35.0 23.1 L34.1 24.9 L33.0 26.6 L31.7 28.2 L30.3 29.7 L28.6 31.2 L26.6 32.4 L24.4 33.4 L22.0 34.0 L19.4 34.1 L16.9 33.8 L14.5 33.0 L12.4 32.0 L10.5 30.6 L8.9 29.1 L7.5 27.5 L6.3 25.9 L5.3 24.1 L4.4 22.2 L3.9 20.3 L3.6 18.2 L3.8 16.0 L4.6 14.0 L5.8 12.1"/></svg></span>
+<span class="day"><b>T</b></span>
+<span class="day"><b>F</b></span>
+<span class="day we"><b>S</b></span>
+<span class="day we"><b>S</b></span>
+<span class="day"><b>M</b></span>
+<span class="day"><b>T</b></span>
+<span class="day"><b>W</b></span>
+<span class="day"><b>T</b></span>
+<span class="day"><b>F</b></span>
+<span class="day we"><b>S</b></span>
+<span class="mband">Nov</span>
+<span class="day we"><b>S</b></span>
+<span class="day"><b>M</b><svg class="ink mk-netflix" viewBox="0 0 40 40" style="--r:5deg"><path pathLength="1" d="M18.1 7.3 L20.4 7.5 L22.7 7.8 L24.8 8.2 L27.0 8.8 L29.1 9.6 L31.2 10.7 L33.0 12.0 L34.5 13.6 L35.6 15.5 L36.3 17.5 L36.3 19.6 L35.9 21.6 L35.1 23.5 L34.0 25.3 L32.7 26.9 L31.3 28.4 L29.7 29.7 L27.9 31.0 L26.0 32.1 L23.8 33.0 L21.4 33.7 L18.9 33.9 L16.4 33.7 L14.0 33.1 L11.8 32.0 L10.0 30.6 L8.4 29.1 L7.2 27.3 L6.2 25.6 L5.4 23.7 L4.8 21.9 L4.4 19.9 L4.3 17.9 L4.5 15.9 L5.1 13.8 L6.2 11.9 L7.7 10.2 L9.7 8.8 L11.9 7.8 L14.3 7.2 L16.7 6.9 L19.2 6.9 L21.5 7.1 L23.8 7.5"/></svg></span>
+<span class="day"><b>T</b><svg class="ink mk-spotify" viewBox="0 0 40 40" style="--r:9deg"><path pathLength="1" d="M7.9 27.2 L6.7 25.6 L5.5 23.9 L4.6 22.0 L4.1 20.0 L3.9 17.9 L4.3 15.8 L5.2 13.8 L6.6 12.1 L8.4 10.6 L10.5 9.4 L12.7 8.6 L15.0 8.0 L17.3 7.6 L19.6 7.4 L22.0 7.4 L24.4 7.5 L26.8 7.9 L29.1 8.7 L31.3 9.8 L33.1 11.3 L34.5 13.1 L35.5 15.2 L35.9 17.3 L35.8 19.3 L35.4 21.4 L34.8 23.3 L33.9 25.1 L32.9 26.9 L31.7 28.6 L30.2 30.2 L28.3 31.7 L26.2 32.9 L23.8 33.7 L21.2 34.1 L18.6 34.0 L16.1 33.5 L13.8 32.6 L11.8 31.4 L9.9 30.0 L8.4 28.5 L6.9 26.9 L5.7 25.2 L4.6 23.3 L3.8 21.3"/></svg></span>
+<span class="day"><b>W</b></span>
+<span class="day"><b>T</b></span>
+<span class="day"><b>F</b></span>
+<span class="day we"><b>S</b></span>
+<span class="day we"><b>S</b></span>
+<span class="day"><b>M</b></span>
+<span class="day"><b>T</b></span>
+<span class="day"><b>W</b></span>
+<span class="day"><b>T</b></span>
+<span class="day"><b>F</b></span>
+<span class="day we"><b>S</b><svg class="ink mk-icloud" viewBox="0 0 40 40" style="--r:8deg"><path pathLength="1" d="M5.1 17.7 L5.4 15.7 L6.1 13.7 L7.1 11.8 L8.6 10.1 L10.5 8.7 L12.8 7.7 L15.2 7.1 L17.7 6.9 L20.1 7.0 L22.4 7.4 L24.7 8.0 L26.8 8.8 L28.9 9.7 L30.8 10.8 L32.7 12.1 L34.3 13.7 L35.6 15.5 L36.4 17.6 L36.7 19.7 L36.4 21.8 L35.6 23.9 L34.4 25.7 L32.9 27.3 L31.2 28.7 L29.4 30.0 L27.4 31.1 L25.4 32.1 L23.2 33.0 L20.8 33.5 L18.2 33.7 L15.6 33.6 L13.2 32.9 L10.9 31.8 L9.0 30.4 L7.4 28.7 L6.3 26.8 L5.5 24.9 L5.0 22.9 L4.6 20.9 L4.5 18.9 L4.6 16.9 L5.1 14.9 L5.9 12.8 L7.1 10.9"/></svg></span>
+<span class="day we"><b>S</b></span>
+<span class="day"><b>M</b></span>
+<span class="day"><b>T</b></span>
+<span class="day"><b>W</b></span>
+<span class="day"><b>T</b></span>
+<span class="day"><b>F</b></span>
+<span class="day we"><b>S</b><svg class="ink mk-gym" viewBox="0 0 40 40" style="--r:-12deg"><path pathLength="1" d="M7.7 10.9 L9.5 9.5 L11.7 8.5 L14.0 7.8 L16.3 7.4 L18.7 7.4 L21.0 7.5 L23.2 7.8 L25.4 8.2 L27.7 8.9 L29.8 9.7 L31.8 10.9 L33.6 12.4 L35.0 14.1 L35.9 16.1 L36.3 18.2 L36.2 20.2 L35.7 22.3 L34.8 24.1 L33.6 25.9 L32.3 27.4 L30.8 28.9 L29.1 30.3 L27.3 31.6 L25.2 32.6 L23.0 33.5 L20.5 33.9 L17.9 34.0 L15.4 33.5 L13.1 32.7 L11.0 31.4 L9.3 30.0 L7.9 28.3 L6.7 26.6 L5.8 24.8 L5.0 22.9 L4.5 21.0 L4.1 19.0 L4.1 16.9 L4.6 14.8 L5.4 12.8 L6.8 11.0 L8.6 9.4 L10.8 8.3 L13.2 7.5"/></svg></span>
+<span class="day we"><b>S</b></span>
+<span class="day"><b>M</b></span>
+<span class="day"><b>T</b></span>
+<span class="day"><b>W</b></span>
+<span class="day"><b>T</b></span>
+<span class="day"><b>F</b></span>
+<span class="day we"><b>S</b></span>
+<span class="day we"><b>S</b></span>
+<span class="day"><b>M</b></span>
+<span class="day none"></span>
+</div>
+      </div>
+      <figcaption>
+        <p class="example">Sample statement, September to November 2026</p>
+        <ul class="key" aria-label="Recurring charges found">
+          <li class="k-netflix"><svg class="mk-netflix" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2.5c4.4 0 7.6 3.2 7.4 7.4-.2 4-3.6 7.4-7.6 7.3C5.6 17 2.5 13.7 2.6 9.8 2.7 5.6 6 2.4 10.6 2.6"/></svg><strong>Netflix</strong><span>on the 2nd · £13.99 · seen 3×</span></li>
+          <li class="k-spotify"><svg class="mk-spotify" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2.5c4.4 0 7.6 3.2 7.4 7.4-.2 4-3.6 7.4-7.6 7.3C5.6 17 2.5 13.7 2.6 9.8 2.7 5.6 6 2.4 10.6 2.6"/></svg><strong>Spotify</strong><span>on the 3rd · £12.99 · seen 3×</span></li>
+          <li class="k-icloud"><svg class="mk-icloud" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2.5c4.4 0 7.6 3.2 7.4 7.4-.2 4-3.6 7.4-7.6 7.3C5.6 17 2.5 13.7 2.6 9.8 2.7 5.6 6 2.4 10.6 2.6"/></svg><strong>iCloud+</strong><span>on the 14th · £2.99 · seen 3×</span></li>
+          <li class="k-gym"><svg class="mk-gym" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2.5c4.4 0 7.6 3.2 7.4 7.4-.2 4-3.6 7.4-7.6 7.3C5.6 17 2.5 13.7 2.6 9.8 2.7 5.6 6 2.4 10.6 2.6"/></svg><strong>Gym</strong><span>on the 21st · £24.00 · seen 3×</span></li>
+        </ul>
+        <p class="total"><strong>£53.97 a month</strong><span>£647.64 a year, in four sample charges</span></p>
+      </figcaption>
+    </figure>
   </div>
 
-  <section aria-labelledby="what">
-    <div class="wrap narrow">
-      <div class="answer">
-        <h2 id="what">What is Subdar?</h2>
-        <p>Subdar is a subscription tracker for Android that finds the subscriptions you forgot. Import a bank or card statement (PDF, CSV, OFX or a photo) and Subdar lists every charge that repeats on a steady schedule. Then it reminds you before each charge, warns you before free trials end, and helps you cancel what you don't use.</p>
-        <p>Unlike apps that ask for your bank login, Subdar never connects to your bank. Statements are read on your phone and deleted after the scan, and your subscriptions never leave the device.</p>
-      </div>
-    </div>
-  </section>
-
-  <section id="how" class="alt" aria-labelledby="how-h">
+  <section id="how" aria-labelledby="how-h">
     <div class="wrap">
-      <div class="section-head">
-        <h2 id="how-h">Three steps to every forgotten charge</h2>
-        <p>Most banks let you download a statement. That file is all Subdar needs.</p>
+      <div class="head">
+        <h2 id="how-h">From statement to reminder in three steps</h2>
+        <p>One month can't prove a charge repeats, so Subdar asks for your last 3 months. Most banks let you download them in a minute.</p>
       </div>
       <ol class="steps">
-        <li><h3>Download a statement</h3><p>Get the last 3 months from your bank's app or website as PDF, CSV or OFX, export PayPal activity, or take a photo of a paper statement.</p></li>
-        <li><h3>Subdar finds the repeats</h3><p>It reads the files on your phone and lists the charges that repeat, with how often each was seen. Every result is a suggestion: you choose what to add.</p></li>
-        <li><h3>Get reminded, then decide</h3><p>Reminders before every charge and before free trials end. When something isn't worth it, cancel links and steps are one tap away.</p></li>
+        <li>
+          <h3>1. Download a statement</h3>
+          <p>PDF, CSV or OFX from your bank's app or website, PayPal's activity export, or a photo of a paper statement.</p>
+          <div class="artifact">
+            <table class="stmt" aria-label="Example statement rows">
+              <tr class="hit"><td>02 Nov</td><td>NETFLIX.COM</td><td>13.99</td></tr>
+              <tr><td>02 Nov</td><td>TESCO STORES 2041</td><td>38.20</td></tr>
+              <tr class="hit"><td>02 Oct</td><td>NETFLIX.COM</td><td>13.99</td></tr>
+              <tr><td>29 Sep</td><td>TFL TRAVEL CH</td><td>7.40</td></tr>
+              <tr class="hit"><td>02 Sep</td><td>NETFLIX.COM</td><td>13.99</td></tr>
+            </table>
+          </div>
+        </li>
+        <li>
+          <h3>2. Subdar circles the repeats</h3>
+          <p>It reads the files on your phone and lists each charge that came back, with how often it was seen. You tick what to track.</p>
+          <div class="artifact" aria-hidden="true">
+<div class="mini">
+<span></span>
+<span>1</span>
+<span>2</span>
+<span>3</span>
+<span class="m">SEP</span><span></span><span><svg class="ink mk-netflix" viewBox="0 0 40 40" style="--r:6deg"><path pathLength="1" d="M34.6 14.9 L35.7 16.7 L36.3 18.7 L36.4 20.8 L36.0 22.9 L35.1 24.8 L33.7 26.5 L32.1 28.0 L30.3 29.3 L28.5 30.4 L26.5 31.3 L24.4 32.1 L22.2 32.8 L19.8 33.2 L17.4 33.3 L14.9 33.1 L12.5 32.4 L10.3 31.3 L8.5 29.9 L7.0 28.2 L6.0 26.3 L5.3 24.4 L5.0 22.4 L4.8 20.5 L4.9 18.6 L5.1 16.6 L5.6 14.7 L6.5 12.7 L7.7 10.9 L9.3 9.3 L11.3 7.9 L13.6 7.0 L16.1 6.5 L18.6 6.4 L21.0 6.6 L23.4 7.2 L25.6 7.9 L27.7 8.9 L29.6 9.9 L31.5 11.1 L33.3 12.5 L34.8 14.2 L36.0 16.0 L36.8 18.1 L37.1 20.2"/></svg></span><span></span>
+<span class="m">OCT</span><span></span><span><svg class="ink mk-netflix" viewBox="0 0 40 40" style="--r:-12deg"><path pathLength="1" d="M6.5 25.2 L5.7 23.4 L5.1 21.6 L4.8 19.7 L4.6 17.7 L4.9 15.6 L5.6 13.6 L6.7 11.8 L8.4 10.2 L10.4 8.9 L12.6 8.0 L15.0 7.4 L17.4 7.2 L19.8 7.3 L22.1 7.5 L24.3 7.9 L26.5 8.5 L28.7 9.2 L30.8 10.2 L32.8 11.6 L34.4 13.2 L35.6 15.0 L36.3 17.1 L36.5 19.2 L36.2 21.3 L35.4 23.3 L34.3 25.1 L33.0 26.8 L31.6 28.3 L30.0 29.7 L28.2 31.0 L26.3 32.2 L24.1 33.1 L21.6 33.8 L19.1 34.1 L16.5 33.9 L14.1 33.2 L11.8 32.1 L9.9 30.8 L8.3 29.2 L7.0 27.4 L6.0 25.6 L5.2 23.7 L4.6 21.8 L4.2 19.8"/></svg></span><span></span>
+<span class="m">NOV</span><span></span><span><svg class="ink mk-netflix" viewBox="0 0 40 40" style="--r:-3deg"><path pathLength="1" d="M35.5 18.8 L35.2 20.8 L34.6 22.7 L33.8 24.6 L32.9 26.4 L31.7 28.1 L30.3 29.7 L28.6 31.2 L26.5 32.5 L24.2 33.3 L21.6 33.8 L19.0 33.8 L16.5 33.3 L14.2 32.4 L12.2 31.2 L10.4 29.9 L8.8 28.4 L7.3 26.9 L6.0 25.2 L5.0 23.4 L4.1 21.4 L3.7 19.3 L3.7 17.1 L4.3 15.0 L5.5 13.0 L7.1 11.3 L9.1 10.0 L11.3 8.9 L13.6 8.2 L15.9 7.6 L18.3 7.3 L20.7 7.2 L23.1 7.2 L25.6 7.5 L28.0 8.1 L30.4 9.0 L32.4 10.4 L34.1 12.1 L35.3 14.1 L35.9 16.2 L36.1 18.4 L35.8 20.5 L35.3 22.5 L34.5 24.4 L33.6 26.3"/></svg></span><span></span>
+</div>
+          </div>
+        </li>
+        <li>
+          <h3>3. Get reminded before it's charged</h3>
+          <p>Up to 3 reminders per item, at the time you choose, plus a warning before each free trial ends.</p>
+          <div class="artifact">
+            <div class="reminder"><small>Subdar · reminder</small><strong>Netflix £13.99 tomorrow</strong><span>Still using it? Cancel help is one tap away.</span></div>
+          </div>
+        </li>
       </ol>
     </div>
   </section>
 
-  <section aria-labelledby="tour-h">
-    <div class="wrap section-head">
-      <h2 id="tour-h">Built to be clear at a glance</h2>
+  <section aria-labelledby="screens-h">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="screens-h">What it looks like on your phone</h2>
+        <p>Real screens from the app, filled with sample data. Light and dark themes are free for everyone.</p>
+      </div>
+      <ul class="screens" aria-label="App screenshots" tabindex="0">
+        <li><img src="/img/screen-1-review-480.webp" srcset="/img/screen-1-review-480.webp 480w, /img/screen-1-review-740.webp 740w" sizes="15rem" width="480" height="983" loading="lazy" alt="Review screen after a scan: We found 12 recurring charges, about £279.40 a month, with Netflix seen 3 times."><span>Every repeat found in one scan</span></li>
+        <li><img src="/img/screen-2-home-480.webp" srcset="/img/screen-2-home-480.webp 480w, /img/screen-2-home-740.webp 740w" sizes="15rem" width="480" height="983" loading="lazy" alt="Home screen: this month's total, yearly total and the next charges."><span>Your month at a glance</span></li>
+        <li><img src="/img/screen-4-reminders-480.webp" srcset="/img/screen-4-reminders-480.webp 480w, /img/screen-4-reminders-740.webp 740w" sizes="15rem" width="480" height="983" loading="lazy" alt="Reminder settings with a status card that says reminders are working."><span>Reminders you can check</span></li>
+        <li><img src="/img/screen-7-cancel-480.webp" srcset="/img/screen-7-cancel-480.webp 480w, /img/screen-7-cancel-740.webp 740w" sizes="15rem" width="480" height="983" loading="lazy" alt="Cancel help with steps and a link to the service's cancel page."><span>Cancel help when you're done</span></li>
+        <li><img src="/img/screen-8-dark-480.webp" srcset="/img/screen-8-dark-480.webp 480w, /img/screen-8-dark-740.webp 740w" sizes="15rem" width="480" height="983" loading="lazy" alt="Subscriptions list in the dark theme."><span>Dark theme, free</span></li>
+      </ul>
     </div>
-    <ul class="gallery" aria-label="App screenshots" tabindex="0">
-      <li><img src="/img/1-review-540.webp" srcset="/img/1-review-540.webp 540w, /img/1-review-1080.webp 1080w" sizes="250px" width="540" height="960" loading="lazy" alt="Forgotten subscriptions, found in one scan: the review screen lists 12 recurring charges."></li>
-      <li><img src="/img/2-home-540.webp" srcset="/img/2-home-540.webp 540w, /img/2-home-1080.webp 1080w" sizes="250px" width="540" height="960" loading="lazy" alt="Your month at a glance: this month's total, yearly total and next charges."></li>
-      <li><img src="/img/3-plan-540.webp" srcset="/img/3-plan-540.webp 540w, /img/3-plan-1080.webp 1080w" sizes="250px" width="540" height="960" loading="lazy" alt="Pick your plan and the price fills in."></li>
-      <li><img src="/img/4-reminders-540.webp" srcset="/img/4-reminders-540.webp 540w, /img/4-reminders-1080.webp 1080w" sizes="250px" width="540" height="960" loading="lazy" alt="Reminders before every charge, with a status card that shows reminders are working."></li>
-      <li><img src="/img/5-import-540.webp" srcset="/img/5-import-540.webp 540w, /img/5-import-1080.webp 1080w" sizes="250px" width="540" height="960" loading="lazy" alt="Choose a statement to import. Read on your phone, files deleted after the scan."></li>
-      <li><img src="/img/7-cancel-540.webp" srcset="/img/7-cancel-540.webp 540w, /img/7-cancel-1080.webp 1080w" sizes="250px" width="540" height="960" loading="lazy" alt="Cancel help with steps and a link to the service's cancel page."></li>
-      <li><img src="/img/8-dark-540.webp" srcset="/img/8-dark-540.webp 540w, /img/8-dark-1080.webp 1080w" sizes="250px" width="540" height="960" loading="lazy" alt="Subscriptions list in dark mode, free for everyone."></li>
-    </ul>
-    <p class="gallery-hint">Scroll sideways for more screens.</p>
   </section>
 
-  <section id="features" class="alt" aria-labelledby="features-h">
+  <section aria-labelledby="privacy-h">
     <div class="wrap">
-      <div class="section-head">
+      <div class="head">
+        <h2 id="privacy-h">Your statement stays on your phone</h2>
+        <p>A subscription tracker sees what you spend, so Subdar keeps all of it on your device. The <a href="/privacy">privacy policy</a> has every detail, including what Google Play and RevenueCat see if you buy Pro.</p>
+      </div>
+      <ul class="ruled">
+        <li><svg class="tick-ink" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><h3>No bank login</h3><p>Subdar never connects to your bank. If your bank lets you download a statement, Subdar can read it.</p></li>
+        <li><svg class="tick-ink" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><h3>Nothing uploaded</h3><p>Statements are read on your phone, and imported files are deleted after the scan.</p></li>
+        <li><svg class="tick-ink" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><h3>No account, no ads</h3><p>No sign-up, no ads and no analytics, in the app or on this website.</p></li>
+        <li><svg class="tick-ink" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><h3>Encrypted backups</h3><p>Save an encrypted backup file and restore it on a new phone. You keep the file.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="features" aria-labelledby="features-h">
+    <div class="wrap">
+      <div class="head">
         <h2 id="features-h">Everything you pay for, in one place</h2>
         <p>Subscriptions, bills and one-off purchases, on any billing cycle and in any currency.</p>
       </div>
-      <div class="features">
-        <article class="feature">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></div>
-          <h3>Find what you forgot</h3>
-          <p>Reads PDF, CSV and OFX statements, PayPal's activity export, and photos or screenshots. You can also paste or share bank texts and receipt emails.</p>
-        </article>
-        <article class="feature">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></div>
-          <h3>Add a service in a few taps</h3>
-          <p>Search hundreds of services and pick your plan: price, cycle and currency fill in. Plan prices cover popular services in the US, UK, Canada, Australia and India, checked on each service's own pricing page. Add rent, phone, insurance or anything else yourself, or import a CSV.</p>
-        </article>
-        <article class="feature">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg></div>
-          <h3>Reminders you can trust</h3>
-          <ul>
-            <li>Up to 3 reminders per item, at the time you choose</li>
-            <li>Free-trial and cancel-by reminders</li>
-            <li>A status card that tells you if reminders are blocked</li>
-          </ul>
-        </article>
-        <article class="feature">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></div>
-          <h3>See where your money goes</h3>
-          <ul>
-            <li>Monthly and yearly totals, by category and tag</li>
-            <li>A calendar of every charge day and the next 30 days</li>
-            <li>A monthly limit and a "Still using it?" check</li>
-          </ul>
-        </article>
-        <article class="feature">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15 9l-6 6M9 9l6 6"/></svg></div>
-          <h3>Cancel what you don't want</h3>
-          <p>Cancel links and steps for many services, a shortcut to your Google Play subscriptions, and a refund request you edit and send yourself. Track each refund as requested, received or refused.</p>
-        </article>
-        <article class="feature">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h10M4 17h7"/><circle cx="18" cy="16" r="3"/></svg></div>
-          <h3>Organise it your way</h3>
-          <ul>
-            <li>Tags, categories and payment methods, with filters</li>
-            <li>New card? Move every subscription on it in one go</li>
-            <li>Shared a plan? Totals show only your share</li>
-            <li>Every currency, converted with daily European Central Bank rates</li>
-          </ul>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="privacy-band" aria-labelledby="privacy-h">
-    <div class="wrap">
-      <div class="section-head">
-        <h2 id="privacy-h">Your statements never leave your phone</h2>
-        <p>A subscription tracker sees what you spend, so Subdar keeps all of it on your device.</p>
-      </div>
-      <div class="privacy-points">
-        <div class="pp">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
-          <h3>No bank login</h3>
-          <p>Subdar never connects to your bank. If your bank lets you download a statement, Subdar can read it.</p>
-        </div>
-        <div class="pp">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5"/><path d="M4 20h16" /><path d="M3 3l18 18"/></svg>
-          <h3>Nothing uploaded</h3>
-          <p>Statements are read on your phone, and imported files are deleted after the scan.</p>
-        </div>
-        <div class="pp">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/><path d="M3 3l18 18"/></svg>
-          <h3>No account, no ads</h3>
-          <p>No sign-up, no ads and no analytics, in the app or on this website.</p>
-        </div>
-        <div class="pp">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 7H4v13h16z"/><path d="M8 7V4h8v3"/><path d="M10 13h4"/></svg>
-          <h3>Encrypted backups</h3>
-          <p>Save an encrypted backup file and restore it on a new phone. You keep the file.</p>
-        </div>
-      </div>
-      <p class="note">The details, including what Google Play and RevenueCat see when you buy Pro, are in the <a href="/privacy">privacy policy</a>.</p>
+      <ul class="ruled">
+        <li><svg class="tick-ink" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><h3>Find what you forgot</h3><p>Reads PDF, CSV and OFX statements, PayPal's activity export, and photos or screenshots. You can also paste or share bank texts and receipt emails.</p></li>
+        <li><svg class="tick-ink" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><h3>Add a service in a few taps</h3><p>Search hundreds of services and pick your plan: price, cycle and currency fill in. Prices for popular services in the US, UK, Canada, Australia and India are checked on each service's own pricing page.</p></li>
+        <li><svg class="tick-ink" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><h3>Reminders you can trust</h3><p>Up to 3 reminders per item, free-trial and cancel-by reminders, and a status card that tells you if your phone is blocking them.</p></li>
+        <li><svg class="tick-ink" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><h3>See where your money goes</h3><p>Monthly and yearly totals by category and tag, a calendar of every charge day, a monthly limit and a "Still using it?" check.</p></li>
+        <li><svg class="tick-ink" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><h3>Cancel what you don't want</h3><p>Cancel links and steps for many services, a shortcut to your Google Play subscriptions, and a refund request you edit and send yourself.</p></li>
+        <li><svg class="tick-ink" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><h3>Organise it your way</h3><p>Tags, categories and payment methods. Move everything off an old card in one go. Shared a plan? Totals show only your share. Every currency, converted with daily European Central Bank rates.</p></li>
+      </ul>
     </div>
   </section>
 
   <section id="pricing" aria-labelledby="pricing-h">
     <div class="wrap">
-      <div class="section-head">
+      <div class="head">
         <h2 id="pricing-h">Free to track. Pro when you want more.</h2>
-        <p>Pro is yearly or lifetime, through Google Play, in your local currency. No free trial that turns into a charge.</p>
+        <p>Pro is yearly or lifetime, bought through Google Play in your local currency. There is no free trial that turns into a charge.</p>
       </div>
-      <div class="plans">
-        <div class="plan">
-          <h3>Free</h3>
-          <p class="price">Free forever, no ads</p>
-          <ul>
-            <li>Unlimited subscriptions and bills</li>
-            <li>Reminders, free-trial and cancel-by alerts</li>
-            <li>Your first statement scan</li>
-            <li>Monthly and yearly totals, by category</li>
-            <li>Cancel help and refund tracking</li>
-            <li>Encrypted backup, light and dark themes</li>
-          </ul>
-        </div>
-        <div class="plan pro">
-          <h3>Pro</h3>
-          <p class="price">Yearly or lifetime</p>
-          <ul>
-            <li>A statement scan every month, with price-rise alerts</li>
-            <li>A check that cancellations really stopped</li>
-            <li>Cost per use, with a keep, review or cancel verdict</li>
-            <li>Deep insights: cheaper plans, trends and your year in review</li>
-            <li>Home-screen widget</li>
-            <li>Invoices and contracts attached to each item</li>
-            <li>CSV and calendar (.ics) export</li>
-          </ul>
-        </div>
-      </div>
-      <p class="note">Yearly Pro reminds you 7 days before it renews. Cancel any time in Google Play.</p>
+      <table class="plans">
+        <caption>Yearly Pro reminds you 7 days before it renews. Cancel any time in Google Play.</caption>
+        <thead><tr><th scope="col">What you get</th><th scope="col">Free<small>no ads</small></th><th scope="col">Pro<small>yearly or lifetime</small></th></tr></thead>
+        <tbody>
+<tr class="group"><th scope="rowgroup" colspan="3">Track</th></tr>
+<tr><th scope="row">Unlimited subscriptions and bills</th><td class="yes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span class="sr">Included</span></td><td class="yes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span class="sr">Included</span></td></tr>
+<tr><th scope="row">Reminders, free-trial and cancel-by alerts</th><td class="yes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span class="sr">Included</span></td><td class="yes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span class="sr">Included</span></td></tr>
+<tr><th scope="row">Totals by category and a charge calendar</th><td class="yes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span class="sr">Included</span></td><td class="yes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span class="sr">Included</span></td></tr>
+<tr><th scope="row">Cancel help and refund tracking</th><td class="yes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span class="sr">Included</span></td><td class="yes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span class="sr">Included</span></td></tr>
+<tr><th scope="row">Encrypted backup, light and dark themes</th><td class="yes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span class="sr">Included</span></td><td class="yes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span class="sr">Included</span></td></tr>
+<tr class="group"><th scope="rowgroup" colspan="3">Scan</th></tr>
+<tr><th scope="row">Statement scans</th><td>First scan</td><td>Every month</td></tr>
+<tr><th scope="row">Price-rise alerts from your statements</th><td class="no"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 12h10"/></svg><span class="sr">Not included</span></td><td class="yes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span class="sr">Included</span></td></tr>
+<tr><th scope="row">A check that cancellations really stopped</th><td class="no"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 12h10"/></svg><span class="sr">Not included</span></td><td class="yes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span class="sr">Included</span></td></tr>
+<tr class="group"><th scope="rowgroup" colspan="3">Go deeper</th></tr>
+<tr><th scope="row">Cost per use, with a keep, review or cancel verdict</th><td class="no"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 12h10"/></svg><span class="sr">Not included</span></td><td class="yes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span class="sr">Included</span></td></tr>
+<tr><th scope="row">Deep insights: cheaper plans, trends, your year in review</th><td class="no"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 12h10"/></svg><span class="sr">Not included</span></td><td class="yes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span class="sr">Included</span></td></tr>
+<tr><th scope="row">Home-screen widget</th><td class="no"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 12h10"/></svg><span class="sr">Not included</span></td><td class="yes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span class="sr">Included</span></td></tr>
+<tr><th scope="row">Invoices and contracts attached to each item</th><td class="no"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 12h10"/></svg><span class="sr">Not included</span></td><td class="yes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span class="sr">Included</span></td></tr>
+<tr><th scope="row">CSV and calendar (.ics) export</th><td class="no"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 12h10"/></svg><span class="sr">Not included</span></td><td class="yes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span class="sr">Included</span></td></tr>
+        </tbody>
+      </table>
     </div>
   </section>
 
-  <section id="faq" class="alt" aria-labelledby="faq-h">
+  <section id="guides" aria-labelledby="guides-h">
     <div class="wrap">
-      <div class="section-head">
-        <h2 id="faq-h">Questions, answered</h2>
+      <div class="head">
+        <h2 id="guides-h">Guides</h2>
+        <p>Plain answers to the questions people ask before they download a subscription tracker.</p>
+      </div>
+      <ul class="guides">
+        <li><a href="/guides/find-forgotten-subscriptions"><strong>How to find forgotten subscriptions in your bank statement</strong><span>Which months to download, what to search for, and the places charges hide.</span></a></li>
+        <li><a href="/guides/subscription-tracker-without-bank-login"><strong>Can you track subscriptions without linking your bank?</strong><span>Bank-linked apps, manual lists and statement import, compared.</span></a></li>
+        <li><a href="/guides/cancel-google-play-subscription"><strong>How to cancel a Google Play subscription on Android</strong><span>The steps on your phone and on the web, and what happens to what you paid.</span></a></li>
+        <li><a href="/guides/cancel/"><strong>How to cancel a subscription: 285 step-by-step guides</strong><span>Steps and the official cancel link for Netflix, Spotify, gyms, phone plans, AI tools and more.</span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-h">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="faq-h">Questions people ask</h2>
+        <p>More help on the <a href="/support">support page</a>, or email <a href="mailto:support@subdar.app">support@subdar.app</a>.</p>
       </div>
       <div class="faq">
-        <details open><summary>What is Subdar?</summary><p>Subdar is a subscription tracker for Android. It finds the recurring charges in a bank or card statement you download, then reminds you before every charge and before free trials end. Statements are read on your phone, with no bank login and no account.</p></details>
+<details open><summary>What is Subdar?</summary><p>Subdar is a subscription tracker for Android. It finds the recurring charges in a bank or card statement you download, then reminds you before every charge and before free trials end. Statements are read on your phone, with no bank login and no account.</p></details>
         <details><summary>How do I find subscriptions I forgot about?</summary><p>Download your last 3 months of statements from your bank's app or website as PDF, CSV or OFX files, or take photos of them, and import them into Subdar. It looks for charges that repeat on a steady schedule and lists each one with how often it was seen. You choose which ones to track.</p></details>
         <details><summary>Does Subdar need my bank login?</summary><p>No. Subdar never connects to your bank. It reads a statement file you download yourself, so it works with any bank or card that lets you download a statement as PDF, CSV or OFX, or show one you can photograph.</p></details>
         <details><summary>Is my bank statement uploaded anywhere?</summary><p>No. Statements are read on your phone and the imported files are deleted after the scan. Your subscriptions are stored only on your phone. There is no Subdar account and no Subdar server that holds them.</p></details>
@@ -315,41 +431,41 @@
         <details><summary>Is there an iPhone version?</summary><p>Not yet. Subdar is for Android.</p></details>
         <details><summary>How do I move Subdar to a new phone?</summary><p>Save an encrypted backup file in Settings › Backup, then restore it on the new phone with the same password. Pro comes back with <em>Restore purchase</em>.</p></details>
       </div>
-      <p class="note">More help on the <a href="/support">support page</a>, or email <a href="mailto:support@subdar.app">support@subdar.app</a>.</p>
     </div>
   </section>
 
-  <section class="cta-band" aria-labelledby="cta-h">
+  <div class="close">
     <div class="wrap">
-      <div class="cta-card">
-        <h2 id="cta-h">Stop paying for things you forgot.</h2>
-        <p>Subdar is coming soon to Google Play. Want to know the day it's out? Send us a one-line email.</p>
+      <div class="sticky">
+        <h2>Subdar is coming to Google Play.</h2>
+        <p>Want a reminder the day it's out? Send us a one-line email and we'll write back when you can download it.</p>
         <div class="actions">
-          <a class="btn btn-ghost" href="mailto:support@subdar.app?subject=Tell%20me%20when%20Subdar%20launches">Email me at launch</a>
+          <a class="btn btn-ink" href="mailto:support@subdar.app?subject=Tell%20me%20when%20Subdar%20launches">Email me at launch</a>
         </div>
       </div>
     </div>
-  </section>
+  </div>
 </main>
 
 <footer class="site-footer">
   <div class="wrap">
     <div class="cols">
       <div>
-        <a class="brand" href="/"><img src="/img/icon.png" width="34" height="34" alt="">Subdar</a>
+        <a class="brand" href="/"><img src="/img/icon.png" width="32" height="32" alt="">Subdar</a>
         <p class="tagline">Subscription tracker for Android. No bank login.</p>
       </div>
       <nav aria-label="Footer">
         <a href="/#how">How it works</a>
-        <a href="/#pricing">Pricing</a>
-        <a href="/#faq">FAQ</a>
         <a href="/support">Support</a>
+        <a href="/#pricing">Pricing</a>
         <a href="/privacy">Privacy policy</a>
+        <a href="/guides/">Guides</a>
         <a href="/support#delete-data">Delete your data</a>
+        <a href="/#faq">FAQ</a>
         <a href="mailto:support@subdar.app">support@subdar.app</a>
       </nav>
     </div>
-    <p class="fine">© 2026 Subdar by HV Pubudu. Google Play is a trademark of Google LLC. Service names in screenshots belong to their owners.</p>
+    <p class="fine">© 2026 Subdar by HV Pubudu. Google Play is a trademark of Google LLC. Service names in examples and screenshots belong to their owners.</p>
   </div>
 </footer>
 </body>
