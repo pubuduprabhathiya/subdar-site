@@ -34,15 +34,25 @@
       "url": "https://subdar.app/",
       "logo": "https://subdar.app/img/icon.png",
       "email": "support@subdar.app",
-      "founder": { "@type": "Person", "name": "HV Pubudu" },
-      "contactPoint": { "@type": "ContactPoint", "contactType": "customer support", "email": "support@subdar.app", "availableLanguage": "English" }
+      "founder": {
+        "@type": "Person",
+        "name": "HV Pubudu"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "support@subdar.app",
+        "availableLanguage": "English"
+      }
     },
     {
       "@type": "WebSite",
       "@id": "https://subdar.app/#website",
       "url": "https://subdar.app/",
       "name": "Subdar",
-      "publisher": { "@id": "https://subdar.app/#org" },
+      "publisher": {
+        "@id": "https://subdar.app/#org"
+      },
       "inLanguage": "en"
     },
     {
@@ -71,24 +81,108 @@
         "Encrypted backup file",
         "No account, no ads, no analytics"
       ],
-      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD", "description": "Free to download. Pro (yearly or lifetime) is an in-app purchase through Google Play." },
-      "publisher": { "@id": "https://subdar.app/#org" }
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "description": "Free to download. Pro (yearly or lifetime) is an in-app purchase through Google Play."
+      },
+      "publisher": {
+        "@id": "https://subdar.app/#org"
+      }
     },
     {
       "@type": "FAQPage",
       "@id": "https://subdar.app/#faq",
       "mainEntity": [
-        { "@type": "Question", "name": "What is Subdar?", "acceptedAnswer": { "@type": "Answer", "text": "Subdar is a subscription tracker for Android. It finds the recurring charges in a bank or card statement you download, then reminds you before every charge and before free trials end. Statements are read on your phone, with no bank login and no account." } },
-        { "@type": "Question", "name": "How do I find subscriptions I forgot about?", "acceptedAnswer": { "@type": "Answer", "text": "Download your last 3 months of statements from your bank's app or website as PDF, CSV or OFX files, or take photos of them, and import them into Subdar. It looks for charges that repeat on a steady schedule and lists each one with how often it was seen. You choose which ones to track." } },
-        { "@type": "Question", "name": "Does Subdar need my bank login?", "acceptedAnswer": { "@type": "Answer", "text": "No. Subdar never connects to your bank. It reads a statement file you download yourself, so it works with any bank or card that lets you download a statement as PDF, CSV or OFX, or show one you can photograph." } },
-        { "@type": "Question", "name": "Is my bank statement uploaded anywhere?", "acceptedAnswer": { "@type": "Answer", "text": "No. Statements are read on your phone and the imported files are deleted after the scan. Your subscriptions are stored only on your phone. There is no Subdar account and no Subdar server that holds them." } },
-        { "@type": "Question", "name": "Is Subdar free?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Unlimited tracking, reminders and your first statement scan are free, with no ads. Pro, yearly or lifetime through Google Play, adds a scan every month, cost per use, deep insights, a home-screen widget, attachments and exports. There is no free trial that turns into a charge." } },
-        { "@type": "Question", "name": "Which file types can Subdar read?", "acceptedAnswer": { "@type": "Answer", "text": "PDF, CSV and OFX statements from banks and cards, PayPal's activity export, and photos or screenshots of a statement. You can also paste or share bank texts and receipt emails into the app." } },
-        { "@type": "Question", "name": "Can Subdar remind me before a free trial ends?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Add the trial's end date and Subdar reminds you before it turns into a paid subscription. You can set up to 3 reminders per item at the time of day you choose, and a status card tells you if your phone is blocking reminders." } },
-        { "@type": "Question", "name": "Does Subdar cancel subscriptions for me?", "acceptedAnswer": { "@type": "Answer", "text": "No, you stay in control. Subdar gives you cancel links and steps for many services, a shortcut to your Google Play subscriptions, and a refund request message you edit and send yourself." } },
-        { "@type": "Question", "name": "Does Subdar work with any currency?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Every item can use its own currency, and totals are converted to your home currency with daily European Central Bank rates. A free community feed covers currencies the European Central Bank doesn't." } },
-        { "@type": "Question", "name": "Is there an iPhone version?", "acceptedAnswer": { "@type": "Answer", "text": "Not yet. Subdar is for Android." } },
-        { "@type": "Question", "name": "How do I move Subdar to a new phone?", "acceptedAnswer": { "@type": "Answer", "text": "Save an encrypted backup file in Settings, Backup, then restore it on the new phone with the same password. Pro comes back with Restore purchase." } }
+        {
+          "@type": "Question",
+          "name": "What is Subdar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Subdar is a subscription tracker for Android. It finds the recurring charges in a bank or card statement you download, then reminds you before every charge and before free trials end. Statements are read on your phone, with no bank login and no account."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I find subscriptions I forgot about?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Download your last 3 months of statements from your bank’s app or website as PDF, CSV or OFX files, or take photos of them, and import them into Subdar. It looks for charges that repeat on a steady schedule and lists each one with how often it was seen. You choose which ones to track."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Subdar need my bank login?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Subdar never connects to your bank. It reads a statement file you download yourself, so it works with any bank or card that lets you download a statement as PDF, CSV or OFX, or show one you can photograph."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is my bank statement uploaded anywhere?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Statements are read on your phone and the imported files are deleted after the scan. Your subscriptions are stored only on your phone. There is no Subdar account and no Subdar server that holds them."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Subdar free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Unlimited tracking, reminders and your first statement scan are free, with no ads. Pro, yearly or lifetime through Google Play, adds a scan every month, cost per use, deep insights, a home-screen widget, attachments and exports. There is no free trial that turns into a charge."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which file types can Subdar read?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "PDF, CSV and OFX statements from banks and cards, PayPal’s activity export, and photos or screenshots of a statement. You can also paste or share bank texts and receipt emails into the app."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can Subdar remind me before a free trial ends?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Add the trial’s end date and Subdar reminds you before it turns into a paid subscription. You can set up to 3 reminders per item at the time of day you choose, and a status card tells you if your phone is blocking reminders."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Subdar cancel subscriptions for me?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, you stay in control. Subdar gives you cancel links and steps for many services, a shortcut to your Google Play subscriptions, and a refund request message you edit and send yourself."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Subdar work with any currency?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Every item can use its own currency, and totals are converted to your home currency with daily European Central Bank rates. A free community feed covers currencies the European Central Bank doesn’t."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there an iPhone version?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not yet. Subdar is for Android."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I move Subdar to a new phone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Save an encrypted backup file in Settings, Backup, then restore it on the new phone with the same password. Pro comes back with Restore purchase."
+          }
+        }
       ]
     }
   ]
@@ -114,9 +208,9 @@
 <main id="main">
   <div class="hero wrap">
     <div class="hero-top">
-      <h1>Find the subscriptions hiding in your bank statement.</h1>
+      <h1>Find subscriptions hiding in your bank statement.</h1>
       <div>
-        <p class="lead">Subdar is a subscription tracker for Android. It reads the statement you download from your bank, circles every charge that comes back each month, and reminds you before the next one. On your phone, with no bank login.</p>
+        <p class="lead">An Android app that circles every repeat charge in your statement.</p>
         <div class="actions">
           <a class="btn btn-ink" href="mailto:support@subdar.app?subject=Tell%20me%20when%20Subdar%20launches">Email me at launch</a>
           <!-- At launch: replace this status line with a Google Play link to https://play.google.com/store/apps/details?id=app.subdar -->
@@ -261,12 +355,16 @@
       </div>
       <figcaption>
         <p class="example">Sample statement, September to November 2026</p>
-        <ul class="key" aria-label="Recurring charges found">
-          <li class="k-netflix"><svg class="mk-netflix" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2.5c4.4 0 7.6 3.2 7.4 7.4-.2 4-3.6 7.4-7.6 7.3C5.6 17 2.5 13.7 2.6 9.8 2.7 5.6 6 2.4 10.6 2.6"/></svg><strong>Netflix</strong><span>on the 2nd · £13.99 · seen 3×</span></li>
-          <li class="k-spotify"><svg class="mk-spotify" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2.5c4.4 0 7.6 3.2 7.4 7.4-.2 4-3.6 7.4-7.6 7.3C5.6 17 2.5 13.7 2.6 9.8 2.7 5.6 6 2.4 10.6 2.6"/></svg><strong>Spotify</strong><span>on the 3rd · £12.99 · seen 3×</span></li>
-          <li class="k-icloud"><svg class="mk-icloud" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2.5c4.4 0 7.6 3.2 7.4 7.4-.2 4-3.6 7.4-7.6 7.3C5.6 17 2.5 13.7 2.6 9.8 2.7 5.6 6 2.4 10.6 2.6"/></svg><strong>iCloud+</strong><span>on the 14th · £2.99 · seen 3×</span></li>
-          <li class="k-gym"><svg class="mk-gym" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2.5c4.4 0 7.6 3.2 7.4 7.4-.2 4-3.6 7.4-7.6 7.3C5.6 17 2.5 13.7 2.6 9.8 2.7 5.6 6 2.4 10.6 2.6"/></svg><strong>Gym</strong><span>on the 21st · £24.00 · seen 3×</span></li>
-        </ul>
+        <table class="key">
+          <caption class="sr">Recurring charges found in the sample statement</caption>
+          <thead><tr><th scope="col">Charge</th><th scope="col">Day</th><th scope="col">Amount</th><th scope="col">Seen</th></tr></thead>
+          <tbody>
+          <tr class="k-netflix"><th scope="row"><svg class="mk-netflix" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2.5c4.4 0 7.6 3.2 7.4 7.4-.2 4-3.6 7.4-7.6 7.3C5.6 17 2.5 13.7 2.6 9.8 2.7 5.6 6 2.4 10.6 2.6"/></svg>Netflix</th><td>2nd</td><td>£13.99</td><td>3 times</td></tr>
+          <tr class="k-spotify"><th scope="row"><svg class="mk-spotify" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2.5c4.4 0 7.6 3.2 7.4 7.4-.2 4-3.6 7.4-7.6 7.3C5.6 17 2.5 13.7 2.6 9.8 2.7 5.6 6 2.4 10.6 2.6"/></svg>Spotify</th><td>3rd</td><td>£12.99</td><td>3 times</td></tr>
+          <tr class="k-icloud"><th scope="row"><svg class="mk-icloud" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2.5c4.4 0 7.6 3.2 7.4 7.4-.2 4-3.6 7.4-7.6 7.3C5.6 17 2.5 13.7 2.6 9.8 2.7 5.6 6 2.4 10.6 2.6"/></svg>iCloud+</th><td>14th</td><td>£2.99</td><td>3 times</td></tr>
+          <tr class="k-gym"><th scope="row"><svg class="mk-gym" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2.5c4.4 0 7.6 3.2 7.4 7.4-.2 4-3.6 7.4-7.6 7.3C5.6 17 2.5 13.7 2.6 9.8 2.7 5.6 6 2.4 10.6 2.6"/></svg>Gym</th><td>21st</td><td>£24.00</td><td>3 times</td></tr>
+          </tbody>
+        </table>
         <p class="total"><strong>£53.97 a month</strong><span>£647.64 a year, in four sample charges</span></p>
       </figcaption>
     </figure>
@@ -276,12 +374,12 @@
     <div class="wrap">
       <div class="head">
         <h2 id="how-h">From statement to reminder in three steps</h2>
-        <p>One month can't prove a charge repeats, so Subdar asks for your last 3 months. Most banks let you download them in a minute.</p>
+        <p>One month can’t prove a repeat, so Subdar reads your last three.</p>
       </div>
       <ol class="steps">
         <li>
           <h3>1. Download a statement</h3>
-          <p>PDF, CSV or OFX from your bank's app or website, PayPal's activity export, or a photo of a paper statement.</p>
+          <p>PDF, CSV or OFX from your bank, PayPal’s export, or a photo.</p>
           <div class="artifact">
             <table class="stmt" aria-label="Example statement rows">
               <tr class="hit"><td>02 Nov</td><td>NETFLIX.COM</td><td>13.99</td></tr>
@@ -294,24 +392,24 @@
         </li>
         <li>
           <h3>2. Subdar circles the repeats</h3>
-          <p>It reads the files on your phone and lists each charge that came back, with how often it was seen. You tick what to track.</p>
+          <p>Read on your phone. Every repeat is listed; you tick what to track.</p>
           <div class="artifact" aria-hidden="true">
 <div class="mini">
 <span></span>
 <span>1</span>
 <span>2</span>
 <span>3</span>
-<span class="m">SEP</span><span></span><span><svg class="ink mk-netflix" viewBox="0 0 40 40" style="--r:6deg"><path pathLength="1" d="M34.6 14.9 L35.7 16.7 L36.3 18.7 L36.4 20.8 L36.0 22.9 L35.1 24.8 L33.7 26.5 L32.1 28.0 L30.3 29.3 L28.5 30.4 L26.5 31.3 L24.4 32.1 L22.2 32.8 L19.8 33.2 L17.4 33.3 L14.9 33.1 L12.5 32.4 L10.3 31.3 L8.5 29.9 L7.0 28.2 L6.0 26.3 L5.3 24.4 L5.0 22.4 L4.8 20.5 L4.9 18.6 L5.1 16.6 L5.6 14.7 L6.5 12.7 L7.7 10.9 L9.3 9.3 L11.3 7.9 L13.6 7.0 L16.1 6.5 L18.6 6.4 L21.0 6.6 L23.4 7.2 L25.6 7.9 L27.7 8.9 L29.6 9.9 L31.5 11.1 L33.3 12.5 L34.8 14.2 L36.0 16.0 L36.8 18.1 L37.1 20.2"/></svg></span><span></span>
-<span class="m">OCT</span><span></span><span><svg class="ink mk-netflix" viewBox="0 0 40 40" style="--r:-12deg"><path pathLength="1" d="M6.5 25.2 L5.7 23.4 L5.1 21.6 L4.8 19.7 L4.6 17.7 L4.9 15.6 L5.6 13.6 L6.7 11.8 L8.4 10.2 L10.4 8.9 L12.6 8.0 L15.0 7.4 L17.4 7.2 L19.8 7.3 L22.1 7.5 L24.3 7.9 L26.5 8.5 L28.7 9.2 L30.8 10.2 L32.8 11.6 L34.4 13.2 L35.6 15.0 L36.3 17.1 L36.5 19.2 L36.2 21.3 L35.4 23.3 L34.3 25.1 L33.0 26.8 L31.6 28.3 L30.0 29.7 L28.2 31.0 L26.3 32.2 L24.1 33.1 L21.6 33.8 L19.1 34.1 L16.5 33.9 L14.1 33.2 L11.8 32.1 L9.9 30.8 L8.3 29.2 L7.0 27.4 L6.0 25.6 L5.2 23.7 L4.6 21.8 L4.2 19.8"/></svg></span><span></span>
-<span class="m">NOV</span><span></span><span><svg class="ink mk-netflix" viewBox="0 0 40 40" style="--r:-3deg"><path pathLength="1" d="M35.5 18.8 L35.2 20.8 L34.6 22.7 L33.8 24.6 L32.9 26.4 L31.7 28.1 L30.3 29.7 L28.6 31.2 L26.5 32.5 L24.2 33.3 L21.6 33.8 L19.0 33.8 L16.5 33.3 L14.2 32.4 L12.2 31.2 L10.4 29.9 L8.8 28.4 L7.3 26.9 L6.0 25.2 L5.0 23.4 L4.1 21.4 L3.7 19.3 L3.7 17.1 L4.3 15.0 L5.5 13.0 L7.1 11.3 L9.1 10.0 L11.3 8.9 L13.6 8.2 L15.9 7.6 L18.3 7.3 L20.7 7.2 L23.1 7.2 L25.6 7.5 L28.0 8.1 L30.4 9.0 L32.4 10.4 L34.1 12.1 L35.3 14.1 L35.9 16.2 L36.1 18.4 L35.8 20.5 L35.3 22.5 L34.5 24.4 L33.6 26.3"/></svg></span><span></span>
+<span class="m">Sep</span><span></span><span><svg class="ink mk-netflix" viewBox="0 0 40 40" style="--r:6deg"><path pathLength="1" d="M34.6 14.9 L35.7 16.7 L36.3 18.7 L36.4 20.8 L36.0 22.9 L35.1 24.8 L33.7 26.5 L32.1 28.0 L30.3 29.3 L28.5 30.4 L26.5 31.3 L24.4 32.1 L22.2 32.8 L19.8 33.2 L17.4 33.3 L14.9 33.1 L12.5 32.4 L10.3 31.3 L8.5 29.9 L7.0 28.2 L6.0 26.3 L5.3 24.4 L5.0 22.4 L4.8 20.5 L4.9 18.6 L5.1 16.6 L5.6 14.7 L6.5 12.7 L7.7 10.9 L9.3 9.3 L11.3 7.9 L13.6 7.0 L16.1 6.5 L18.6 6.4 L21.0 6.6 L23.4 7.2 L25.6 7.9 L27.7 8.9 L29.6 9.9 L31.5 11.1 L33.3 12.5 L34.8 14.2 L36.0 16.0 L36.8 18.1 L37.1 20.2"/></svg></span><span></span>
+<span class="m">Oct</span><span></span><span><svg class="ink mk-netflix" viewBox="0 0 40 40" style="--r:-12deg"><path pathLength="1" d="M6.5 25.2 L5.7 23.4 L5.1 21.6 L4.8 19.7 L4.6 17.7 L4.9 15.6 L5.6 13.6 L6.7 11.8 L8.4 10.2 L10.4 8.9 L12.6 8.0 L15.0 7.4 L17.4 7.2 L19.8 7.3 L22.1 7.5 L24.3 7.9 L26.5 8.5 L28.7 9.2 L30.8 10.2 L32.8 11.6 L34.4 13.2 L35.6 15.0 L36.3 17.1 L36.5 19.2 L36.2 21.3 L35.4 23.3 L34.3 25.1 L33.0 26.8 L31.6 28.3 L30.0 29.7 L28.2 31.0 L26.3 32.2 L24.1 33.1 L21.6 33.8 L19.1 34.1 L16.5 33.9 L14.1 33.2 L11.8 32.1 L9.9 30.8 L8.3 29.2 L7.0 27.4 L6.0 25.6 L5.2 23.7 L4.6 21.8 L4.2 19.8"/></svg></span><span></span>
+<span class="m">Nov</span><span></span><span><svg class="ink mk-netflix" viewBox="0 0 40 40" style="--r:-3deg"><path pathLength="1" d="M35.5 18.8 L35.2 20.8 L34.6 22.7 L33.8 24.6 L32.9 26.4 L31.7 28.1 L30.3 29.7 L28.6 31.2 L26.5 32.5 L24.2 33.3 L21.6 33.8 L19.0 33.8 L16.5 33.3 L14.2 32.4 L12.2 31.2 L10.4 29.9 L8.8 28.4 L7.3 26.9 L6.0 25.2 L5.0 23.4 L4.1 21.4 L3.7 19.3 L3.7 17.1 L4.3 15.0 L5.5 13.0 L7.1 11.3 L9.1 10.0 L11.3 8.9 L13.6 8.2 L15.9 7.6 L18.3 7.3 L20.7 7.2 L23.1 7.2 L25.6 7.5 L28.0 8.1 L30.4 9.0 L32.4 10.4 L34.1 12.1 L35.3 14.1 L35.9 16.2 L36.1 18.4 L35.8 20.5 L35.3 22.5 L34.5 24.4 L33.6 26.3"/></svg></span><span></span>
 </div>
           </div>
         </li>
         <li>
-          <h3>3. Get reminded before it's charged</h3>
-          <p>Up to 3 reminders per item, at the time you choose, plus a warning before each free trial ends.</p>
+          <h3>3. Get reminded before it’s charged</h3>
+          <p>Up to 3 reminders per charge, and a warning before trials end.</p>
           <div class="artifact">
-            <div class="reminder"><small>Subdar · reminder</small><strong>Netflix £13.99 tomorrow</strong><span>Still using it? Cancel help is one tap away.</span></div>
+            <div class="reminder"><small>Subdar reminder</small><strong>Netflix £13.99 tomorrow</strong><span>Still using it? Cancel help is one tap away.</span></div>
           </div>
         </li>
       </ol>
@@ -322,13 +420,13 @@
     <div class="wrap">
       <div class="head">
         <h2 id="screens-h">What it looks like on your phone</h2>
-        <p>Real screens from the app, filled with sample data. Light and dark themes are free for everyone.</p>
+        <p>Real screens, sample data. Both themes are free.</p>
       </div>
       <ul class="screens" aria-label="App screenshots" tabindex="0">
         <li><img src="/img/screen-1-review-480.webp" srcset="/img/screen-1-review-480.webp 480w, /img/screen-1-review-740.webp 740w" sizes="15rem" width="480" height="983" loading="lazy" alt="Review screen after a scan: We found 12 recurring charges, about £279.40 a month, with Netflix seen 3 times."><span>Every repeat found in one scan</span></li>
         <li><img src="/img/screen-2-home-480.webp" srcset="/img/screen-2-home-480.webp 480w, /img/screen-2-home-740.webp 740w" sizes="15rem" width="480" height="983" loading="lazy" alt="Home screen: this month's total, yearly total and the next charges."><span>Your month at a glance</span></li>
         <li><img src="/img/screen-4-reminders-480.webp" srcset="/img/screen-4-reminders-480.webp 480w, /img/screen-4-reminders-740.webp 740w" sizes="15rem" width="480" height="983" loading="lazy" alt="Reminder settings with a status card that says reminders are working."><span>Reminders you can check</span></li>
-        <li><img src="/img/screen-7-cancel-480.webp" srcset="/img/screen-7-cancel-480.webp 480w, /img/screen-7-cancel-740.webp 740w" sizes="15rem" width="480" height="983" loading="lazy" alt="Cancel help with steps and a link to the service's cancel page."><span>Cancel help when you're done</span></li>
+        <li><img src="/img/screen-7-cancel-480.webp" srcset="/img/screen-7-cancel-480.webp 480w, /img/screen-7-cancel-740.webp 740w" sizes="15rem" width="480" height="983" loading="lazy" alt="Cancel help with steps and a link to the service's cancel page."><span>Cancel help when you’re done</span></li>
         <li><img src="/img/screen-8-dark-480.webp" srcset="/img/screen-8-dark-480.webp 480w, /img/screen-8-dark-740.webp 740w" sizes="15rem" width="480" height="983" loading="lazy" alt="Subscriptions list in the dark theme."><span>Dark theme, free</span></li>
       </ul>
     </div>
@@ -338,13 +436,13 @@
     <div class="wrap">
       <div class="head">
         <h2 id="privacy-h">Your statement stays on your phone</h2>
-        <p>A subscription tracker sees what you spend, so Subdar keeps all of it on your device. The <a href="/privacy">privacy policy</a> has every detail, including what Google Play and RevenueCat see if you buy Pro.</p>
+        <p>What you spend stays on your device. The <a href="/privacy">privacy policy</a> has the details.</p>
       </div>
       <ul class="ruled">
-        <li><svg class="tick-ink" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><h3>No bank login</h3><p>Subdar never connects to your bank. If your bank lets you download a statement, Subdar can read it.</p></li>
-        <li><svg class="tick-ink" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><h3>Nothing uploaded</h3><p>Statements are read on your phone, and imported files are deleted after the scan.</p></li>
-        <li><svg class="tick-ink" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><h3>No account, no ads</h3><p>No sign-up, no ads and no analytics, in the app or on this website.</p></li>
-        <li><svg class="tick-ink" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><h3>Encrypted backups</h3><p>Save an encrypted backup file and restore it on a new phone. You keep the file.</p></li>
+        <li><svg class="tick-ink" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><h3>No bank login</h3><p>Subdar reads a file you download. It never connects to your bank.</p></li>
+        <li><svg class="tick-ink" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><h3>Nothing uploaded</h3><p>Files are read on your phone and deleted after the scan.</p></li>
+        <li><svg class="tick-ink" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><h3>No account, no ads</h3><p>No sign-up, ads or analytics, here or in the app.</p></li>
+        <li><svg class="tick-ink" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><h3>Encrypted backups</h3><p>A backup file you keep, restored on any new phone.</p></li>
       </ul>
     </div>
   </section>
@@ -353,15 +451,15 @@
     <div class="wrap">
       <div class="head">
         <h2 id="features-h">Everything you pay for, in one place</h2>
-        <p>Subscriptions, bills and one-off purchases, on any billing cycle and in any currency.</p>
+        <p>Subscriptions, bills and one-offs, on any cycle, in any currency.</p>
       </div>
       <ul class="ruled">
-        <li><svg class="tick-ink" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><h3>Find what you forgot</h3><p>Reads PDF, CSV and OFX statements, PayPal's activity export, and photos or screenshots. You can also paste or share bank texts and receipt emails.</p></li>
-        <li><svg class="tick-ink" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><h3>Add a service in a few taps</h3><p>Search hundreds of services and pick your plan: price, cycle and currency fill in. Prices for popular services in the US, UK, Canada, Australia and India are checked on each service's own pricing page.</p></li>
-        <li><svg class="tick-ink" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><h3>Reminders you can trust</h3><p>Up to 3 reminders per item, free-trial and cancel-by reminders, and a status card that tells you if your phone is blocking them.</p></li>
-        <li><svg class="tick-ink" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><h3>See where your money goes</h3><p>Monthly and yearly totals by category and tag, a calendar of every charge day, a monthly limit and a "Still using it?" check.</p></li>
-        <li><svg class="tick-ink" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><h3>Cancel what you don't want</h3><p>Cancel links and steps for many services, a shortcut to your Google Play subscriptions, and a refund request you edit and send yourself.</p></li>
-        <li><svg class="tick-ink" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><h3>Organise it your way</h3><p>Tags, categories and payment methods. Move everything off an old card in one go. Shared a plan? Totals show only your share. Every currency, converted with daily European Central Bank rates.</p></li>
+        <li><svg class="tick-ink" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><h3>Find what you forgot</h3><p>Statements as PDF, CSV or OFX, PayPal exports, photos and screenshots.</p></li>
+        <li><svg class="tick-ink" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><h3>Add a service in a few taps</h3><p>Hundreds of services. Pick a plan and a checked price fills in.</p></li>
+        <li><svg class="tick-ink" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><h3>Reminders you can trust</h3><p>Up to 3 per item, trial and cancel-by reminders, and a check that your phone isn’t blocking them.</p></li>
+        <li><svg class="tick-ink" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><h3>See where your money goes</h3><p>Totals by category and tag, a charge calendar, a monthly limit and a “Still using it?” check.</p></li>
+        <li><svg class="tick-ink" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><h3>Cancel what you don’t want</h3><p>Cancel links and steps, a Google Play shortcut and a refund request you send yourself.</p></li>
+        <li><svg class="tick-ink" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><h3>Organise it your way</h3><p>Tags, payment methods, shared plans at your share, any currency at daily European Central Bank rates.</p></li>
       </ul>
     </div>
   </section>
@@ -370,7 +468,7 @@
     <div class="wrap">
       <div class="head">
         <h2 id="pricing-h">Free to track. Pro when you want more.</h2>
-        <p>Pro is yearly or lifetime, bought through Google Play in your local currency. There is no free trial that turns into a charge.</p>
+        <p>Yearly or lifetime, through Google Play. No trial that turns into a charge.</p>
       </div>
       <table class="plans">
         <caption>Yearly Pro reminds you 7 days before it renews. Cancel any time in Google Play.</caption>
@@ -401,7 +499,7 @@
     <div class="wrap">
       <div class="head">
         <h2 id="guides-h">Guides</h2>
-        <p>Plain answers to the questions people ask before they download a subscription tracker.</p>
+        <p>Plain answers before you download anything.</p>
       </div>
       <ul class="guides">
         <li><a href="/guides/find-forgotten-subscriptions"><strong>How to find forgotten subscriptions in your bank statement</strong><span>Which months to download, what to search for, and the places charges hide.</span></a></li>
@@ -419,15 +517,15 @@
         <p>More help on the <a href="/support">support page</a>, or email <a href="mailto:support@subdar.app">support@subdar.app</a>.</p>
       </div>
       <div class="faq">
-<details open><summary>What is Subdar?</summary><p>Subdar is a subscription tracker for Android. It finds the recurring charges in a bank or card statement you download, then reminds you before every charge and before free trials end. Statements are read on your phone, with no bank login and no account.</p></details>
-        <details><summary>How do I find subscriptions I forgot about?</summary><p>Download your last 3 months of statements from your bank's app or website as PDF, CSV or OFX files, or take photos of them, and import them into Subdar. It looks for charges that repeat on a steady schedule and lists each one with how often it was seen. You choose which ones to track.</p></details>
+<details><summary>What is Subdar?</summary><p>Subdar is a subscription tracker for Android. It finds the recurring charges in a bank or card statement you download, then reminds you before every charge and before free trials end. Statements are read on your phone, with no bank login and no account.</p></details>
+        <details><summary>How do I find subscriptions I forgot about?</summary><p>Download your last 3 months of statements from your bank’s app or website as PDF, CSV or OFX files, or take photos of them, and import them into Subdar. It looks for charges that repeat on a steady schedule and lists each one with how often it was seen. You choose which ones to track.</p></details>
         <details><summary>Does Subdar need my bank login?</summary><p>No. Subdar never connects to your bank. It reads a statement file you download yourself, so it works with any bank or card that lets you download a statement as PDF, CSV or OFX, or show one you can photograph.</p></details>
         <details><summary>Is my bank statement uploaded anywhere?</summary><p>No. Statements are read on your phone and the imported files are deleted after the scan. Your subscriptions are stored only on your phone. There is no Subdar account and no Subdar server that holds them.</p></details>
         <details><summary>Is Subdar free?</summary><p>Yes. Unlimited tracking, reminders and your first statement scan are free, with no ads. Pro, yearly or lifetime through Google Play, adds a scan every month, cost per use, deep insights, a home-screen widget, attachments and exports. There is no free trial that turns into a charge.</p></details>
-        <details><summary>Which file types can Subdar read?</summary><p>PDF, CSV and OFX statements from banks and cards, PayPal's activity export, and photos or screenshots of a statement. You can also paste or share bank texts and receipt emails into the app.</p></details>
-        <details><summary>Can Subdar remind me before a free trial ends?</summary><p>Yes. Add the trial's end date and Subdar reminds you before it turns into a paid subscription. You can set up to 3 reminders per item at the time of day you choose, and a status card tells you if your phone is blocking reminders.</p></details>
+        <details><summary>Which file types can Subdar read?</summary><p>PDF, CSV and OFX statements from banks and cards, PayPal’s activity export, and photos or screenshots of a statement. You can also paste or share bank texts and receipt emails into the app.</p></details>
+        <details><summary>Can Subdar remind me before a free trial ends?</summary><p>Yes. Add the trial’s end date and Subdar reminds you before it turns into a paid subscription. You can set up to 3 reminders per item at the time of day you choose, and a status card tells you if your phone is blocking reminders.</p></details>
         <details><summary>Does Subdar cancel subscriptions for me?</summary><p>No, you stay in control. Subdar gives you cancel links and steps for many services, a shortcut to your Google Play subscriptions, and a refund request message you edit and send yourself.</p></details>
-        <details><summary>Does Subdar work with any currency?</summary><p>Yes. Every item can use its own currency, and totals are converted to your home currency with daily European Central Bank rates. A free community feed covers currencies the European Central Bank doesn't.</p></details>
+        <details><summary>Does Subdar work with any currency?</summary><p>Yes. Every item can use its own currency, and totals are converted to your home currency with daily European Central Bank rates. A free community feed covers currencies the European Central Bank doesn’t.</p></details>
         <details><summary>Is there an iPhone version?</summary><p>Not yet. Subdar is for Android.</p></details>
         <details><summary>How do I move Subdar to a new phone?</summary><p>Save an encrypted backup file in Settings › Backup, then restore it on the new phone with the same password. Pro comes back with <em>Restore purchase</em>.</p></details>
       </div>
@@ -438,7 +536,7 @@
     <div class="wrap">
       <div class="sticky">
         <h2>Subdar is coming to Google Play.</h2>
-        <p>Want a reminder the day it's out? Send us a one-line email and we'll write back when you can download it.</p>
+        <p>Want to know the day it’s out? Send a one-line email.</p>
         <div class="actions">
           <a class="btn btn-ink" href="mailto:support@subdar.app?subject=Tell%20me%20when%20Subdar%20launches">Email me at launch</a>
         </div>
@@ -452,7 +550,7 @@
     <div class="cols">
       <div>
         <a class="brand" href="/"><img src="/img/icon.png" width="32" height="32" alt="">Subdar</a>
-        <p class="tagline">Subscription tracker for Android. No bank login.</p>
+        <p class="tagline">Subscription tracker for Android.</p>
       </div>
       <nav aria-label="Footer">
         <a href="/#how">How it works</a>

@@ -9,6 +9,9 @@ Prints the page count; rewrites guides/cancel/ in full each run.
 import html, json, pathlib, re, shutil, sys
 from urllib.parse import urlparse
 
+sys.path.insert(0, str(pathlib.Path(__file__).parent))
+from typography import smart_html  # noqa: E402
+
 SITE = pathlib.Path(__file__).resolve().parents[1]
 CATALOG = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else SITE.parent / "subscription-tracker/catalog")
 OUT = SITE / "guides/cancel"
@@ -265,8 +268,8 @@ def main():
         peers = [r for r in by_cat[s["category"]] if r["id"] != s["id"]]
         i = peers and services.index(s) % len(peers)
         related = (peers[i:] + peers[:i])[:4] if peers else []  # rotate so links spread across the category
-        (OUT / f'{s["id"].replace("_", "-")}.html').write_text(page(s, related, header, footer))
-    (OUT / "index.html").write_text(hub(services, header, footer))
+        (OUT / f'{s["id"].replace("_", "-")}.html').write_text(smart_html(page(s, related, header, footer)))
+    (OUT / "index.html").write_text(smart_html(hub(services, header, footer)))
     print(len(services), "cancel guides written to", OUT)
     return services
 

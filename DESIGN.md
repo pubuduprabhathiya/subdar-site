@@ -31,13 +31,19 @@ colors:
 typography:
   display:
     fontFamily: "Urbanist, system-ui, sans-serif"
-    fontSize: "clamp(2.25rem, 6.2vw, 4.75rem)"
+    fontSize: "clamp(2.25rem, 5.6vw, 4.25rem)"
     fontWeight: 800
     lineHeight: 1.08
     letterSpacing: "-0.02em"
   headline:
     fontFamily: "Urbanist, system-ui, sans-serif"
     fontSize: "clamp(1.9rem, 3.6vw, 2.75rem)"
+    fontWeight: 800
+    lineHeight: 1.08
+    letterSpacing: "-0.02em"
+  headline-read:
+    fontFamily: "Urbanist, system-ui, sans-serif"
+    fontSize: "1.6rem"
     fontWeight: 800
     lineHeight: 1.08
     letterSpacing: "-0.02em"
@@ -55,16 +61,50 @@ typography:
     fontFeature: "tnum"
   label-band:
     fontFamily: "Urbanist, system-ui, sans-serif"
-    fontSize: "0.95rem"
+    fontSize: "1rem"
     fontWeight: 800
     lineHeight: 1
-    letterSpacing: "0.06em"
   label-print:
     fontFamily: "Manrope, system-ui, sans-serif"
-    fontSize: "0.72rem"
+    fontSize: "0.8rem"
     fontWeight: 700
     lineHeight: 1
     fontFeature: "tnum"
+  small:
+    fontFamily: "Manrope, system-ui, sans-serif"
+    fontSize: "0.92rem"
+    fontWeight: 600
+    lineHeight: 1.4
+  lead:
+    fontFamily: "Manrope, system-ui, sans-serif"
+    fontSize: "clamp(1.08rem, 1.6vw, 1.22rem)"
+    fontWeight: 400
+    lineHeight: 1.65
+  lead-fixed:
+    fontFamily: "Manrope, system-ui, sans-serif"
+    fontSize: "1.08rem"
+    fontWeight: 400
+    lineHeight: 1.65
+  display-read:
+    fontFamily: "Urbanist, system-ui, sans-serif"
+    fontSize: "clamp(2.2rem, 4.8vw, 3.3rem)"
+    fontWeight: 800
+    lineHeight: 1.08
+  headline-note:
+    fontFamily: "Urbanist, system-ui, sans-serif"
+    fontSize: "clamp(1.7rem, 3.4vw, 2.3rem)"
+    fontWeight: 800
+    lineHeight: 1.08
+  figure:
+    fontFamily: "Urbanist, system-ui, sans-serif"
+    fontSize: "1.9rem"
+    fontWeight: 800
+    lineHeight: 1
+  wordmark:
+    fontFamily: "Urbanist, system-ui, sans-serif"
+    fontSize: "1.4rem"
+    fontWeight: 800
+    lineHeight: 1
 rounded:
   none: "0px"
   button: "3px"
@@ -72,7 +112,7 @@ rounded:
 spacing:
   gutter: "clamp(16px, 3vw, 32px)"
   container: "78rem"
-  read-measure: "46rem"
+  read-measure: "40rem"
   cell: "2.2rem"
   section: "clamp(3.5rem, 8vw, 6rem)"
   head-gap: "2.5rem"
@@ -169,12 +209,12 @@ Matte paper, printed blue, black ink, and four pen colours that each mean one su
 **Character:** Urbanist at weight 800 with tight tracking reads like a planner's printed headings; Manrope carries calm body copy with tabular figures so amounts and dates line up in columns. Both are self-hosted variable fonts, matching the app.
 
 ### Hierarchy
-- **Display** (800, clamp(2.25rem, 6.2vw, 4.75rem), 1.08): home H1 only, held to 14ch. Read pages use a smaller clamp(2.2rem, 4.8vw, 3.3rem).
+- **Display** (800, clamp(2.25rem, 5.6vw, 4.25rem), 1.08): home H1 only, held to 14ch. Read pages use a smaller clamp(2.2rem, 4.8vw, 3.3rem).
 - **Headline** (800, clamp(1.9rem, 3.6vw, 2.75rem), 1.08): section H2s. On read pages H2 is 1.6rem with a 2px ink rule above.
 - **Title** (800, 1.12 to 1.2rem): H3, FAQ summaries, guide list titles, key and reminder names.
-- **Body** (400, 17px, 1.65): all prose; leads at 1.08 to 1.22rem in Secondary Ink, measure 34 to 46rem.
-- **Label, band** (Urbanist 800, 0.95rem, 0.06em, uppercase): month bands and pricing group rows, printed like a planner's header strip.
-- **Label, print** (Manrope 700, 0.72 to 0.85rem, Printed Label Blue): day numbers, column heads, dates, captions.
+- **Body** (400, 17px, 1.65): all prose; leads at 1.08 to 1.22rem in Secondary Ink, measure 34rem for section intros, 62 to 64ch for list and FAQ text.
+- **Label, band** (Urbanist 800, 1rem, sentence case, untracked): month bands (Sep, Oct, Nov). Pricing group rows are Manrope 700 at 0.92rem in Printed Label Blue. No label anywhere uses tracked capitals.
+- **Label, print** (Manrope 700, 0.8rem, Printed Label Blue); **Small** (0.92rem) for nav, captions, status lines and table text: day numbers, column heads, dates, captions.
 
 ### Named Rules
 **The Tabular Figures Rule.** `font-variant-numeric: tabular-nums` is set on body; every price, date and day number aligns in columns.
@@ -187,7 +227,7 @@ One centred container (78rem max, gutter clamp(16px, 3vw, 32px)). Sections stack
 
 The hero splits H1 left and lead plus action right (1.25fr / 1fr), then runs the full-width year-planner strip: a 4.25rem sticky month column plus 31 day columns of at least 2.2rem, scrolling sideways inside a 2px ink frame. Under 640px the hero reorders to H1, lead, action, planner.
 
-Lists are grids, not cards: three-column steps inside one ink frame (one column under 900px), a horizontally scroll-snapping row of screenshot cells, ruled rows with icon / title / text columns. Read pages (guides, support, privacy) use a single 46rem column.
+Lists are grids, not cards: three unequal-width step columns (1.25 / 0.85 / 1) inside one ink frame (one column under 900px), a horizontally scroll-snapping row of screenshot cells, ruled rows with icon / title / text columns. Read pages (guides, support, privacy) use a single 40rem column.
 
 Breakpoints observed: 600, 640, 720, 760, 860, 900px.
 
@@ -219,13 +259,13 @@ Printed and square-cornered.
 Plain text links in Manrope 700 0.95rem, Secondary Ink, under a 2px underline that appears in Ink on hover and on the current page. Brand mark left (32px icon plus Urbanist 800 wordmark). Under 720px, secondary links hide.
 
 ### Year-Planner Strip (signature)
-Month bands in Ink Black with uppercase Urbanist; day heads in Printed Label Blue on Weekend Shade; 3.7rem day cells divided by 1px Printed Grid Blue lines; weekends shaded, missing days hatched. Each charge is a hand-drawn circle in its subscription's pen. Hovering a key row fades every other subscription's circles to 18% and thickens the hovered one's strokes to 4 (CSS `:has`, no script). Under it: a two-column key with pen swatches, and a right-aligned monthly total in Urbanist 800 1.9rem.
+Month bands in Ink Black with Urbanist 800 in sentence case (Sep, Oct, Nov); day heads in Printed Label Blue on Weekend Shade; 3.7rem day cells divided by 1px Printed Grid Blue lines; weekends shaded, missing days hatched. Each charge is a hand-drawn circle in its subscription's pen. Hovering a key row fades every other subscription's circles to 18% and thickens the hovered one's strokes to 4 (CSS `:has`, no script). Under it: a key table (charge, day, amount, seen) with a pen swatch beside each charge, and a right-aligned monthly total in Urbanist 800 1.9rem. Facts sit in columns, never joined with middle dots.
 
 ### Ruled Rows
 Privacy and feature lists: a 2px ink rule on top, 1px grid lines between rows, a pen-stroke tick in Ink, an H3, and Secondary Ink text in three columns (two under 760px). The guides list and FAQ use the same ruled language; FAQ toggles are a drawn plus that loses its vertical stroke when open, and the guides list ends each row with a masked arrow.
 
 ### Printed Table
-The pricing comparison: 2px ink frame, Ink Black head row with Urbanist 800 text, uppercase group rows on Weekend Shade, 1px grid dividers, tick marks in Ink and dashes in Printed Label Blue.
+The pricing comparison: 2px ink frame, Ink Black head row with Urbanist 800 text, sentence-case group rows in Manrope 700 on Weekend Shade, 1px grid dividers, tick marks in Ink and dashes in Printed Label Blue.
 
 ### Read-Page Boxes
 Answer boxes and the privacy summary are 2px ink frames with no fill; the inline call-to-action adds Weekend Shade. Numbered steps sit in 2rem square ink-bordered counters.
@@ -249,4 +289,4 @@ Sticky Yellow, max 30rem, rotated -1.4deg, carrying the only shadow, set on a gr
 - **Don't** add shadows to anything printed on the page; the sticky note is the only lifted object, and there is one.
 - **Don't** animate the circles drawing on; captures, crawlers and background tabs froze it half-drawn, so they ship as static ink.
 - **Don't** use a pen ink for decoration, status or emphasis unrelated to its subscription.
-- **Don't** put small uppercase labels above headings; uppercase tracking belongs to printed planner bands.
+- **Don't** set any label in tracked capitals, month bands included; labels are the body face, a step smaller, sentence case.
