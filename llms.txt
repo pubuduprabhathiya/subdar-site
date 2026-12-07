@@ -14,7 +14,7 @@ Status: coming soon to Google Play (package app.subdar). No iPhone version.
 - Insights: monthly and yearly totals, spending by category and tag, charge calendar, next 30 days, monthly limit.
 - Cancel help: cancel links and steps for many services, a shortcut to Google Play subscriptions, a refund request message the user sends themselves. Subdar does not cancel on the user's behalf.
 - Currencies: every currency, converted with daily European Central Bank rates plus a free community feed for the rest.
-- Pricing: free (unlimited tracking, reminders, first statement scan). Pro is yearly or lifetime via Google Play and adds a monthly scan, price-rise alerts, cancellation checks, cost per use, deep insights, a home-screen widget, attachments, CSV and .ics export. No free trial that turns into a charge.
+- Pricing: free (unlimited tracking, reminders, first statement scan). Pro is yearly or lifetime via Google Play and adds a monthly scan, price-rise alerts, cancellation checks, cost per use, deep insights, attachments, CSV and .ics export. No free trial that turns into a charge.
 - Backup: encrypted backup file the user keeps and restores on a new phone.
 
 ## Pages

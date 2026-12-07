@@ -45,6 +45,7 @@ Statement-based, on-device discovery. The user downloads a statement (PDF, CSV, 
 - Name: Subdar. Publisher: HV Pubudu. Contact: support@subdar.app.
 - App icon `img/icon.png`. The app uses Urbanist (headings) and Manrope (body), both OFL, accent indigo #3245CF.
 - Voice: plain, specific, calm. Short sentences, real numbers, no hype.
+- Site look (user decision, 7 Dec 2026): professional and modern, sitting alongside Copilot Money, Revolut/Monzo and Apple product pages. Category standard at full craft: real app screens large in device frames, bold type, generous white space, one strong brand-colour block. The earlier generic-SaaS and wall-planner looks were both rejected.
 
 ## Evidence on Hand
 

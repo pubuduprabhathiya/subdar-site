@@ -127,8 +127,7 @@ def page(s, related, header, footer):
              '<li>Deleting the app doesn\'t cancel the subscription.</li>',
              '<li>Check your next statement to make sure the charge stopped.</li>']
     if s.get("refundUrl"):
-        body.append(f'<li>Want money back? {e(name)}\'s refund or contact page is '
-                    f'<a href="{e(s["refundUrl"])}" rel="nofollow">{e(short_url(s["refundUrl"]))}</a>.</li>')
+        body.append(f'<li>Want money back? Use <a href="{e(s["refundUrl"])}" rel="nofollow">{e(name)}\'s refund or contact page</a>.</li>')
     body.append('</ul>')
 
     if related:
@@ -136,13 +135,22 @@ def page(s, related, header, footer):
                  *[f'<li><a href="/guides/cancel/{r["id"].replace("_", "-")}">How to cancel {e(r["name"])}</a></li>' for r in related],
                  '</ul>']
 
-    srcs = ", ".join(f'<a href="{e(u)}" rel="nofollow">{e(short_url(u))}</a>' for u in s["sources"][:4])
+    labels, helps = [], 0
+    for u in dict.fromkeys(s["sources"][:4]):  # each link gets its own words (WCAG 2.4.4)
+        if u == s["cancelUrl"]:
+            labels.append((u, "cancel page"))
+        elif u == s.get("refundUrl"):
+            labels.append((u, "refund or contact page"))
+        else:
+            helps += 1
+            labels.append((u, "help page" if helps == 1 else f"help page {helps}"))
+    srcs = ", ".join(f'<a href="{e(u)}" rel="nofollow">{t}</a>' for u, t in labels)
     body.append(f'<p class="meta">Steps from Subdar\'s service catalog, checked against {e(name)}\'s own pages: {srcs}. '
                 f'Something changed? <a href="mailto:support@subdar.app?subject={e(name)}%20cancel%20steps">Tell us</a>.</p>')
     body += ['<div class="cta-inline">', '<h2>Find the subscriptions you forgot</h2>',
              '<p>Subdar reads 3 months of statements on your phone, lists every charge that repeats, and reminds you before each one. '
              'No bank login, nothing uploaded. Coming soon to Google Play.</p>',
-             '<p><a class="btn btn-ink" href="mailto:support@subdar.app?subject=Tell%20me%20when%20Subdar%20launches">Email me at launch</a></p>',
+             '<p><a class="btn btn-primary" href="mailto:support@subdar.app?subject=Tell%20me%20when%20Subdar%20launches">Email me at launch</a></p>',
              '</div>']
 
     return f'''<!doctype html>
@@ -153,8 +161,8 @@ def page(s, related, header, footer):
 <title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">
 <link rel="canonical" href="{url}">
-<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#14161a" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#fbfbfd" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b0d12" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="/img/favicon-48.png" sizes="48x48" type="image/png">
 <link rel="icon" href="/img/icon.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
@@ -207,8 +215,8 @@ def hub(services, header, footer):
 <title>How to Cancel a Subscription: {len(services)} Step-by-Step Guides</title>
 <meta name="description" content="Steps and official cancel links for {len(services)} subscriptions, from streaming and music to gyms, phone plans and AI tools.">
 <link rel="canonical" href="{url}">
-<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#14161a" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#fbfbfd" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b0d12" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="/img/favicon-48.png" sizes="48x48" type="image/png">
 <link rel="icon" href="/img/icon.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
@@ -250,7 +258,7 @@ def _selfcheck():
 def main():
     _selfcheck()
     ref = (SITE / "guides/index.html").read_text()
-    header = re.search(r'<div class="binding".*?</header>', ref, re.S).group(0)
+    header = re.search(r'<header class="site-header">.*?</header>', ref, re.S).group(0)
     footer = re.search(r'<footer class="site-footer">.*?</footer>', ref, re.S).group(0)
     services = []
     for f in sorted((CATALOG / "services").glob("*.json")):

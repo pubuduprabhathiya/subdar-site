@@ -1,652 +1,585 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-06T08:07:33+00:00",
+  "generatedAt": "2026-12-07T15:32:57+00:00",
   "title": "Design System: Subdar",
   "extensions": {
     "colorMeta": {
-      "paper": {
-        "role": "neutral",
-        "displayName": "Planner Paper",
-        "canonical": "#ffffff",
-        "tonalRamp": [
-          "#0b0b0b",
-          "#252525",
-          "#424242",
-          "#616161",
-          "#828282",
-          "#a5a5a5",
-          "#c9c9c9",
-          "#eeeeee"
-        ],
-        "scheme": "light",
-        "pairsWith": "paper-night"
-      },
-      "paper-night": {
-        "role": "neutral",
-        "displayName": "Planner Paper (night)",
-        "canonical": "#14161a",
-        "tonalRamp": [
-          "#0b0b0c",
-          "#242527",
-          "#404246",
-          "#5f6166",
-          "#808288",
-          "#a2a5aa",
-          "#c7c9cd",
-          "#edeef1"
-        ],
-        "scheme": "dark",
-        "pairsWith": "paper"
-      },
-      "paper-shade": {
-        "role": "neutral",
-        "displayName": "Weekend Shade",
-        "canonical": "#f3f7fc",
-        "tonalRamp": [
-          "#0a0b0c",
-          "#242527",
-          "#404245",
-          "#5e6266",
-          "#7f8387",
-          "#a2a5aa",
-          "#c7c9cd",
-          "#edeff1"
-        ],
-        "scheme": "light",
-        "pairsWith": "paper-shade-night"
-      },
-      "paper-shade-night": {
-        "role": "neutral",
-        "displayName": "Weekend Shade (night)",
-        "canonical": "#1a1e25",
-        "tonalRamp": [
-          "#0a0b0d",
-          "#232529",
-          "#3f4248",
-          "#5d616a",
-          "#7d838b",
-          "#a0a5ae",
-          "#c5c9d0",
-          "#eceff4"
-        ],
-        "scheme": "dark",
-        "pairsWith": "paper-shade"
-      },
-      "planner-grid": {
-        "role": "neutral",
-        "displayName": "Printed Grid Blue",
-        "canonical": "#9cc3e6",
-        "tonalRamp": [
-          "#050c13",
-          "#172735",
-          "#2b455b",
-          "#426584",
-          "#6287a7",
-          "#85aaca",
-          "#b1cde7",
-          "#ddf1ff"
-        ],
-        "scheme": "light",
-        "pairsWith": "planner-grid-night"
-      },
-      "planner-grid-night": {
-        "role": "neutral",
-        "displayName": "Printed Grid Blue (night)",
-        "canonical": "#34506d",
-        "tonalRamp": [
-          "#060c12",
-          "#192634",
-          "#304459",
-          "#486482",
-          "#6785a5",
-          "#8ba8c8",
-          "#b5cce5",
-          "#e0f1ff"
-        ],
-        "scheme": "dark",
-        "pairsWith": "planner-grid"
-      },
-      "planner-grid-soft": {
-        "role": "neutral",
-        "displayName": "Faint Grid",
-        "canonical": "#d6e6f5",
-        "tonalRamp": [
-          "#090c0e",
-          "#20262c",
-          "#39434c",
-          "#556370",
-          "#768492",
-          "#99a7b5",
-          "#bfcbd5",
-          "#e8f0f7"
-        ],
-        "scheme": "light",
-        "pairsWith": "planner-grid-soft-night"
-      },
-      "planner-grid-soft-night": {
-        "role": "neutral",
-        "displayName": "Faint Grid (night)",
-        "canonical": "#252f3c",
-        "tonalRamp": [
-          "#090b0f",
-          "#20252c",
-          "#3b434d",
-          "#576271",
-          "#788393",
-          "#9aa6b6",
-          "#c1cad6",
-          "#e8eff8"
-        ],
-        "scheme": "dark",
-        "pairsWith": "planner-grid-soft"
-      },
-      "ink": {
+      "brand": {
         "role": "primary",
-        "displayName": "Ink Black",
-        "canonical": "#1d1f24",
-        "tonalRamp": [
-          "#0b0b0c",
-          "#242528",
-          "#404246",
-          "#5f6167",
-          "#808289",
-          "#a2a5ab",
-          "#c7c9ce",
-          "#edeef2"
-        ],
-        "scheme": "light",
-        "pairsWith": "ink-night"
-      },
-      "ink-night": {
-        "role": "primary",
-        "displayName": "Ink Black (night)",
-        "canonical": "#eef0f3",
-        "tonalRamp": [
-          "#0b0b0c",
-          "#242526",
-          "#414244",
-          "#606164",
-          "#818285",
-          "#a3a5a8",
-          "#c8c9cb",
-          "#edeef0"
-        ],
-        "scheme": "dark",
-        "pairsWith": "ink"
-      },
-      "ink-secondary": {
-        "role": "neutral",
-        "displayName": "Secondary Ink",
-        "canonical": "#4b505b",
-        "tonalRamp": [
-          "#0a0b0e",
-          "#23252a",
-          "#3e424a",
-          "#5c616c",
-          "#7d828e",
-          "#a0a5b1",
-          "#c5c9d3",
-          "#ebeef5"
-        ],
-        "scheme": "light",
-        "pairsWith": "ink-secondary-night"
-      },
-      "ink-secondary-night": {
-        "role": "neutral",
-        "displayName": "Secondary Ink (night)",
-        "canonical": "#b9bfca",
-        "tonalRamp": [
-          "#0a0b0d",
-          "#23252a",
-          "#3e4249",
-          "#5c616b",
-          "#7d838d",
-          "#a0a5af",
-          "#c5c9d1",
-          "#ebeff4"
-        ],
-        "scheme": "dark",
-        "pairsWith": "ink-secondary"
-      },
-      "print-blue": {
-        "role": "neutral",
-        "displayName": "Printed Label Blue",
-        "canonical": "#4f7091",
-        "tonalRamp": [
-          "#050c13",
-          "#182635",
-          "#2d445b",
-          "#446484",
-          "#6486a8",
-          "#87a9cb",
-          "#b2cce7",
-          "#dff1ff"
-        ],
-        "scheme": "light",
-        "pairsWith": "print-blue-night"
-      },
-      "print-blue-night": {
-        "role": "neutral",
-        "displayName": "Printed Label Blue (night)",
-        "canonical": "#8aa7c6",
-        "tonalRamp": [
-          "#060c12",
-          "#1a2633",
-          "#314458",
-          "#496480",
-          "#6985a3",
-          "#8ca8c6",
-          "#b6cce3",
-          "#e1f0ff"
-        ],
-        "scheme": "dark",
-        "pairsWith": "print-blue"
-      },
-      "band-night": {
-        "role": "neutral",
-        "displayName": "Night Band",
-        "canonical": "#262b33",
-        "tonalRamp": [
-          "#0a0b0d",
-          "#232529",
-          "#3e4249",
-          "#5c626b",
-          "#7d838c",
-          "#9fa5af",
-          "#c5c9d1",
-          "#ebeff4"
-        ],
-        "scheme": "dark"
-      },
-      "pen-red": {
-        "role": "secondary",
-        "displayName": "Pen Red",
-        "canonical": "#d7263d",
-        "tonalRamp": [
-          "#1f0002",
-          "#4e000b",
-          "#820018",
-          "#ba0027",
-          "#e43648",
-          "#ff656c",
-          "#ff9e9e",
-          "#ffd3d0"
-        ],
-        "scheme": "light",
-        "pairsWith": "pen-red-night"
-      },
-      "pen-red-night": {
-        "role": "secondary",
-        "displayName": "Pen Red (night)",
-        "canonical": "#ff6b7a",
-        "tonalRamp": [
-          "#1d0104",
-          "#490714",
-          "#7a1227",
-          "#af1f3b",
-          "#d8475b",
-          "#fe717e",
-          "#ffa5ab",
-          "#ffd7d9"
-        ],
-        "scheme": "dark",
-        "pairsWith": "pen-red"
-      },
-      "pen-green": {
-        "role": "secondary",
-        "displayName": "Pen Green",
-        "canonical": "#13805a",
-        "tonalRamp": [
-          "#000f07",
-          "#002e1d",
-          "#004f35",
-          "#00744f",
-          "#34976f",
-          "#60ba92",
-          "#99daba",
-          "#cefbe4"
-        ],
-        "scheme": "light",
-        "pairsWith": "pen-green-night"
-      },
-      "pen-green-night": {
-        "role": "secondary",
-        "displayName": "Pen Green (night)",
-        "canonical": "#4cc38a",
-        "tonalRamp": [
-          "#001005",
-          "#002f18",
-          "#00522d",
-          "#007744",
-          "#0e9a64",
-          "#4ebe87",
-          "#8fddb2",
-          "#c8fdde"
-        ],
-        "scheme": "dark",
-        "pairsWith": "pen-green"
-      },
-      "pen-blue": {
-        "role": "primary",
-        "displayName": "Brand Pen Blue",
+        "displayName": "Statement Indigo",
         "canonical": "#3245cf",
         "tonalRamp": [
-          "#040725",
-          "#121c5a",
-          "#243395",
-          "#374dd5",
-          "#5372fe",
-          "#7498ff",
-          "#a2c3ff",
-          "#d2ecff"
-        ],
-        "scheme": "light",
-        "pairsWith": "pen-blue-night"
+          "#0c1134",
+          "#161f5d",
+          "#202d87",
+          "#2a3bb0",
+          "#707ddd",
+          "#a3abe9",
+          "#ccd0f3",
+          "#eaecfa"
+        ]
       },
-      "pen-blue-night": {
+      "brand-hover": {
         "role": "primary",
-        "displayName": "Brand Pen Blue (night)",
-        "canonical": "#9aa8ff",
+        "displayName": "Pressed Indigo",
+        "canonical": "#2636b0",
         "tonalRamp": [
-          "#07091b",
-          "#1d2145",
-          "#353b74",
-          "#4f58a6",
-          "#6e7acd",
-          "#919ef0",
-          "#b8c5ff",
-          "#e2ecff"
-        ],
-        "scheme": "dark",
-        "pairsWith": "pen-blue"
+          "#0a0e2c",
+          "#11184f",
+          "#192372",
+          "#202e96",
+          "#6772c8",
+          "#9da5db",
+          "#c9cdeb",
+          "#e9ebf7"
+        ]
       },
-      "pen-amber": {
-        "role": "secondary",
-        "displayName": "Pen Amber",
-        "canonical": "#b35c00",
+      "brand-ink": {
+        "role": "primary",
+        "displayName": "Indigo Paper",
+        "canonical": "#f6f7ff",
         "tonalRamp": [
-          "#180600",
-          "#3f1900",
-          "#6b2e00",
-          "#9a4600",
-          "#c0681a",
-          "#e48d4b",
-          "#fdb888",
-          "#ffe3c2"
-        ],
-        "scheme": "light",
-        "pairsWith": "pen-amber-night"
+          "#3e3e40",
+          "#6f6f73",
+          "#a0a1a6",
+          "#d1d2d9",
+          "#f9f9ff",
+          "#fbfbff",
+          "#fdfdff",
+          "#fefeff"
+        ]
       },
-      "pen-amber-night": {
-        "role": "secondary",
-        "displayName": "Pen Amber (night)",
-        "canonical": "#f2a94a",
+      "brand-ink-2": {
+        "role": "primary",
+        "displayName": "Indigo Mist",
+        "canonical": "#d5daff",
         "tonalRamp": [
-          "#160700",
-          "#3b1d00",
-          "#643500",
-          "#904f00",
-          "#b67100",
-          "#d99539",
-          "#f4be7f",
-          "#ffe7bc"
-        ],
-        "scheme": "dark",
-        "pairsWith": "pen-amber"
+          "#353640",
+          "#606273",
+          "#8a8ea6",
+          "#b5b9d9",
+          "#e2e5ff",
+          "#eceeff",
+          "#f4f6ff",
+          "#fbfbff"
+        ]
       },
-      "sticky-yellow": {
-        "role": "secondary",
-        "displayName": "Sticky Yellow",
-        "canonical": "#ffe36e",
+      "brand-soft": {
+        "role": "primary",
+        "displayName": "Indigo Wash",
+        "canonical": "#eceffe",
         "tonalRamp": [
-          "#100a00",
-          "#302400",
-          "#534000",
-          "#795e00",
-          "#9b8000",
-          "#bea42e",
-          "#ddc97a",
-          "#fcefba"
+          "#3b3c40",
+          "#6a6c72",
+          "#999ba5",
+          "#c9cbd8",
+          "#f2f4fe",
+          "#f6f8ff",
+          "#fafbff",
+          "#fdfdff"
         ],
-        "scheme": "light",
-        "pairsWith": "sticky-yellow-night"
+        "darkScheme": "brand-soft-dark"
       },
-      "sticky-yellow-night": {
-        "role": "secondary",
-        "displayName": "Sticky Yellow (night)",
-        "canonical": "#e9d35d",
+      "link": {
+        "role": "primary",
+        "displayName": "Link Indigo",
+        "canonical": "#3245cf",
         "tonalRamp": [
-          "#100b00",
-          "#2e2400",
-          "#514100",
-          "#766000",
-          "#988200",
-          "#baa631",
-          "#dacb7b",
-          "#faf0ba"
+          "#0c1134",
+          "#161f5d",
+          "#202d87",
+          "#2a3bb0",
+          "#707ddd",
+          "#a3abe9",
+          "#ccd0f3",
+          "#eaecfa"
         ],
-        "scheme": "dark",
-        "pairsWith": "sticky-yellow"
+        "darkScheme": "link-dark"
       },
-      "sticky-ink": {
+      "bg": {
         "role": "neutral",
-        "displayName": "Sticky Ink",
-        "canonical": "#1d1f24",
+        "displayName": "Near-White Page",
+        "canonical": "#fbfbfd",
         "tonalRamp": [
-          "#0b0b0c",
-          "#242528",
-          "#404246",
-          "#5f6167",
-          "#808289",
-          "#a2a5ab",
-          "#c7c9ce",
-          "#edeef2"
+          "#3f3f3f",
+          "#717172",
+          "#a3a3a4",
+          "#d5d5d7",
+          "#fcfcfe",
+          "#fdfdfe",
+          "#fefefe",
+          "#ffffff"
+        ],
+        "darkScheme": "bg-dark"
+      },
+      "band": {
+        "role": "neutral",
+        "displayName": "Apple-Grey Band",
+        "canonical": "#f2f3f7",
+        "tonalRamp": [
+          "#3c3d3e",
+          "#6d6d6f",
+          "#9d9ea1",
+          "#cecfd2",
+          "#f6f7f9",
+          "#f9fafb",
+          "#fcfcfd",
+          "#fefefe"
+        ],
+        "darkScheme": "band-dark"
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Card White",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#404040",
+          "#737373",
+          "#a6a6a6",
+          "#d9d9d9",
+          "#ffffff",
+          "#ffffff",
+          "#ffffff",
+          "#ffffff"
+        ],
+        "darkScheme": "surface-dark"
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#0b0d12",
+        "tonalRamp": [
+          "#030304",
+          "#050608",
+          "#07080c",
+          "#090b0f",
+          "#545659",
+          "#919294",
+          "#c2c2c4",
+          "#e7e7e7"
+        ],
+        "darkScheme": "ink-dark"
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Slate",
+        "canonical": "#4a4f5c",
+        "tonalRamp": [
+          "#121417",
+          "#212429",
+          "#30333c",
+          "#3f434e",
+          "#80848d",
+          "#aeb0b6",
+          "#d2d3d6",
+          "#ededef"
+        ],
+        "darkScheme": "ink-2-dark"
+      },
+      "ink-3": {
+        "role": "neutral",
+        "displayName": "Muted Slate",
+        "canonical": "#636978",
+        "tonalRamp": [
+          "#191a1e",
+          "#2d2f36",
+          "#40444e",
+          "#545966",
+          "#9296a0",
+          "#b9bcc2",
+          "#d8dadd",
+          "#eff0f2"
+        ],
+        "darkScheme": "ink-3-dark"
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "#e3e5ec",
+        "tonalRamp": [
+          "#39393b",
+          "#66676a",
+          "#949599",
+          "#c1c3c9",
+          "#ebedf2",
+          "#f2f3f6",
+          "#f8f8fa",
+          "#fcfcfd"
+        ],
+        "darkScheme": "line-dark"
+      },
+      "device": {
+        "role": "neutral",
+        "displayName": "Bezel Black",
+        "canonical": "#0e0f12",
+        "tonalRamp": [
+          "#040404",
+          "#060708",
+          "#090a0c",
+          "#0c0d0f",
+          "#565759",
+          "#939394",
+          "#c3c3c4",
+          "#e7e7e7"
+        ],
+        "darkScheme": "device-dark"
+      },
+      "bg-dark": {
+        "role": "neutral",
+        "displayName": "Night Page",
+        "canonical": "#0b0d12",
+        "tonalRamp": [
+          "#030304",
+          "#050608",
+          "#07080c",
+          "#090b0f",
+          "#545659",
+          "#919294",
+          "#c2c2c4",
+          "#e7e7e7"
+        ]
+      },
+      "band-dark": {
+        "role": "neutral",
+        "displayName": "Night Band",
+        "canonical": "#12151c",
+        "tonalRamp": [
+          "#040507",
+          "#08090d",
+          "#0c0e12",
+          "#0f1218",
+          "#595b60",
+          "#949699",
+          "#c4c4c6",
+          "#e7e8e8"
+        ]
+      },
+      "surface-dark": {
+        "role": "neutral",
+        "displayName": "Night Card",
+        "canonical": "#171b24",
+        "tonalRamp": [
+          "#060709",
+          "#0a0c10",
+          "#0f1217",
+          "#14171f",
+          "#5d5f66",
+          "#97989c",
+          "#c5c6c8",
+          "#e8e8e9"
+        ]
+      },
+      "ink-dark": {
+        "role": "neutral",
+        "displayName": "Night Ink",
+        "canonical": "#f2f4f8",
+        "tonalRamp": [
+          "#3c3d3e",
+          "#6d6e70",
+          "#9d9fa1",
+          "#cecfd3",
+          "#f6f7fa",
+          "#f9fafc",
+          "#fcfcfd",
+          "#fefefe"
+        ]
+      },
+      "ink-2-dark": {
+        "role": "neutral",
+        "displayName": "Night Slate",
+        "canonical": "#b6bcc8",
+        "tonalRamp": [
+          "#2e2f32",
+          "#52555a",
+          "#767a82",
+          "#9ba0aa",
+          "#ccd0d8",
+          "#dee1e6",
+          "#edeef1",
+          "#f8f8fa"
+        ]
+      },
+      "ink-3-dark": {
+        "role": "neutral",
+        "displayName": "Night Muted Slate",
+        "canonical": "#959cab",
+        "tonalRamp": [
+          "#25272b",
+          "#43464d",
+          "#61656f",
+          "#7f8591",
+          "#b5bac4",
+          "#cfd2d9",
+          "#e4e6ea",
+          "#f4f5f7"
+        ]
+      },
+      "line-dark": {
+        "role": "neutral",
+        "displayName": "Night Hairline",
+        "canonical": "#272c38",
+        "tonalRamp": [
+          "#0a0b0e",
+          "#121419",
+          "#191d24",
+          "#212530",
+          "#686b74",
+          "#9ea0a5",
+          "#c9cacd",
+          "#e9eaeb"
+        ]
+      },
+      "brand-soft-dark": {
+        "role": "primary",
+        "displayName": "Navy Wash",
+        "canonical": "#171c38",
+        "tonalRamp": [
+          "#06070e",
+          "#0a0d19",
+          "#0f1224",
+          "#141830",
+          "#5d6074",
+          "#9799a5",
+          "#c5c6cd",
+          "#e8e8eb"
+        ]
+      },
+      "link-dark": {
+        "role": "primary",
+        "displayName": "Periwinkle Link",
+        "canonical": "#a8b3ff",
+        "tonalRamp": [
+          "#2a2d40",
+          "#4c5173",
+          "#6d74a6",
+          "#8f98d9",
+          "#c2caff",
+          "#d8ddff",
+          "#e9ecff",
+          "#f6f7ff"
+        ]
+      },
+      "device-dark": {
+        "role": "neutral",
+        "displayName": "Graphite Bezel",
+        "canonical": "#2a2e38",
+        "tonalRamp": [
+          "#0a0c0e",
+          "#131519",
+          "#1b1e24",
+          "#242730",
+          "#6a6d74",
+          "#9fa1a5",
+          "#cacbcd",
+          "#eaeaeb"
         ]
       }
     },
     "typographyMeta": {
       "display": {
         "displayName": "Display",
-        "purpose": "Home H1 only, max 14ch."
+        "purpose": "Home h1 only."
       },
       "headline": {
         "displayName": "Headline",
-        "purpose": "Section H2s."
+        "purpose": "Section and feature h2s."
       },
       "title": {
         "displayName": "Title",
-        "purpose": "H3, FAQ summaries, guide titles, key names."
+        "purpose": "h3, fact, pillar and guide-card labels."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "One-sentence intros under heads, in Slate."
       },
       "body": {
         "displayName": "Body",
-        "purpose": "All prose, tabular figures."
+        "purpose": "All running text."
       },
-      "label-band": {
-        "displayName": "Printed Band",
-        "purpose": "Uppercase month bands and pricing group rows."
-      },
-      "label-print": {
-        "displayName": "Printed Label",
-        "purpose": "Day numbers, column heads, dates, captions in Printed Label Blue."
+      "label": {
+        "displayName": "Label",
+        "purpose": "Nav, status, meta, breadcrumbs, footer."
       }
     },
     "shadows": [
       {
-        "name": "sticky-lift",
-        "value": "0 14px 22px -12px rgba(20, 22, 26, .45), 0 2px 4px rgba(20, 22, 26, .12)",
-        "purpose": "The sticky note only."
+        "name": "tile-lift",
+        "value": "0 1px 2px rgba(11,13,18,.06), 0 4px 12px rgba(11,13,18,.05)",
+        "dark": "0 1px 2px rgba(0,0,0,.4), 0 4px 12px rgba(0,0,0,.3)",
+        "purpose": "Feature tiles resting on the page."
+      },
+      {
+        "name": "device-float",
+        "value": "0 30px 60px -30px rgba(11,13,18,.35), 0 10px 24px -12px rgba(11,13,18,.18)",
+        "dark": "0 30px 60px -30px rgba(0,0,0,.8), 0 10px 24px -12px rgba(0,0,0,.6)",
+        "purpose": "Device frames only."
       }
     ],
     "motion": [
       {
-        "name": "ease-ink",
-        "value": "cubic-bezier(.16, 1, .3, 1)",
-        "purpose": "Stroke-width and opacity change on pen circles when a key row is hovered (.25s)."
+        "name": "state-ease",
+        "value": ".2s ease",
+        "purpose": "Button background, guide-card border, button transform."
       },
       {
-        "name": "scroll-smooth",
+        "name": "press",
+        "value": "transform: scale(.98)",
+        "purpose": "Button active state."
+      },
+      {
+        "name": "smooth-scroll",
         "value": "scroll-behavior: smooth",
-        "purpose": "In-page anchors; switched to auto under prefers-reduced-motion."
+        "purpose": "In-page anchors; disabled under prefers-reduced-motion."
       }
     ],
     "focus": {
-      "value": "outline: 2.5px solid var(--blue); outline-offset: 3px",
-      "purpose": "Every focusable element."
-    },
-    "rules": {
-      "frame": "2px solid var(--ink)",
-      "divider": "1px solid var(--grid)",
-      "soft-divider": "1px solid var(--grid-soft)"
+      "value": "outline: 2.5px solid var(--brand); outline-offset: 3px; border-radius: 6px",
+      "purpose": "Global :focus-visible ring."
     },
     "breakpoints": [
       {
-        "name": "table-tight",
-        "value": "600px"
+        "name": "xs",
+        "value": "520px"
       },
       {
-        "name": "hero-stack",
-        "value": "640px"
+        "name": "stage",
+        "value": "680px"
       },
       {
-        "name": "nav-compact",
-        "value": "720px"
-      },
-      {
-        "name": "key-stack",
+        "name": "sm",
         "value": "760px"
       },
       {
-        "name": "head-stack",
+        "name": "nav",
+        "value": "820px"
+      },
+      {
+        "name": "md",
         "value": "860px"
       },
       {
-        "name": "grid-stack",
+        "name": "pillars",
         "value": "900px"
       }
     ],
-    "darkScheme": {
-      "trigger": "@media (prefers-color-scheme: dark)",
-      "note": "Each colour token swaps to its -night sibling; ink-filled bands swap to band-night with ink-night text."
-    }
+    "colorScheme": "light dark via prefers-color-scheme; -dark color tokens override :root"
   },
   "components": [
     {
-      "name": "Ink Button",
+      "name": "Primary Button",
       "kind": "button",
-      "refersTo": "button-ink",
-      "description": "Primary action: ink fill, printed square corners, turns brand blue on hover.",
-      "html": "<a class=\"ds-btn-ink\" href=\"#\">Email me at launch</a>",
-      "css": ".ds-btn-ink{display:inline-flex;align-items:center;gap:.55rem;padding:.9rem 1.4rem;border-radius:3px;font:800 1rem/1.15 var(--body);text-decoration:none;border:2px solid var(--ink);background:var(--ink);color:var(--paper);cursor:pointer}.ds-btn-ink:hover{background:var(--blue);border-color:var(--blue)}.ds-btn-ink:focus-visible{outline:2.5px solid var(--blue);outline-offset:3px}"
+      "refersTo": "button-primary",
+      "description": "Indigo pill for the one main action (Email me at launch).",
+      "html": "<a class=\"ds-btn-primary\" href=\"#\">Email me at launch</a>",
+      "css": ":root{--bg:#fbfbfd;--surface:#fff;--ink:#0b0d12;--ink-2:#4a4f5c;--line:#e3e5ec;--brand:#3245cf;--brand-hover:#2636b0;--brand-ink:#f6f7ff;--brand-ink-2:#d5daff;--brand-soft:#eceffe;--device:#0e0f12}.ds-btn-primary{display:inline-flex;align-items:center;padding:.85rem 1.5rem;border-radius:999px;background:var(--brand,#3245cf);color:var(--brand-ink,#f6f7ff);font:700 1rem/1.2 Manrope,system-ui,sans-serif;text-decoration:none;transition:background-color .2s ease,transform .2s ease}.ds-btn-primary:hover{background:var(--brand-hover,#2636b0)}.ds-btn-primary:active{transform:scale(.98)}.ds-btn-primary:focus-visible{outline:2.5px solid var(--brand,#3245cf);outline-offset:3px}"
     },
     {
-      "name": "Line Button",
+      "name": "Small Primary Button",
       "kind": "button",
-      "refersTo": "button-line",
-      "description": "Secondary action: ink outline on paper.",
-      "html": "<a class=\"ds-btn-line\" href=\"#\">Read the guides</a>",
-      "css": ".ds-btn-line{display:inline-flex;align-items:center;padding:.9rem 1.4rem;border-radius:3px;font:800 1rem/1.15 var(--body);text-decoration:none;border:2px solid var(--ink);background:transparent;color:var(--ink)}.ds-btn-line:hover{color:var(--blue);border-color:var(--blue)}.ds-btn-line:focus-visible{outline:2.5px solid var(--blue);outline-offset:3px}"
+      "refersTo": "button-primary-sm",
+      "description": "Header action pill.",
+      "html": "<a class=\"ds-btn-sm\" href=\"#\">Get Subdar</a>",
+      "css": ":root{--bg:#fbfbfd;--surface:#fff;--ink:#0b0d12;--ink-2:#4a4f5c;--line:#e3e5ec;--brand:#3245cf;--brand-hover:#2636b0;--brand-ink:#f6f7ff;--brand-ink-2:#d5daff;--brand-soft:#eceffe;--device:#0e0f12}.ds-btn-sm{display:inline-flex;padding:.55rem 1.1rem;border-radius:999px;background:var(--brand,#3245cf);color:var(--brand-ink,#f6f7ff);font:700 .92rem/1.2 Manrope,system-ui,sans-serif;text-decoration:none;transition:background-color .2s ease}.ds-btn-sm:hover{background:var(--brand-hover,#2636b0)}.ds-btn-sm:focus-visible{outline:2.5px solid var(--brand,#3245cf);outline-offset:3px}"
     },
     {
       "name": "Navigation",
       "kind": "nav",
-      "refersTo": "nav",
-      "description": "Text links with a 2px ink underline on hover and on the current page.",
-      "html": "<nav class=\"ds-nav\"><a href=\"#\" aria-current=\"page\">How it works</a><a href=\"#\">Privacy</a><a href=\"#\">Pricing</a><a href=\"#\">Guides</a></nav>",
-      "css": ".ds-nav{display:flex;gap:1.4rem;font-family:var(--body)}.ds-nav a{text-decoration:none;font-weight:700;font-size:.95rem;color:var(--ink-2);padding:.25rem 0;border-bottom:2px solid transparent}.ds-nav a:hover,.ds-nav a[aria-current=page]{color:var(--ink);border-bottom-color:var(--ink)}.ds-nav a:focus-visible{outline:2.5px solid var(--blue);outline-offset:3px}"
+      "refersTo": "navigation",
+      "description": "Sticky header: wordmark left, slate links and one pill right.",
+      "html": "<header class=\"ds-nav\"><a class=\"ds-nav-brand\" href=\"#\">Subdar</a><nav><a href=\"#\">Features</a><a href=\"#\">Pricing</a><a href=\"#\" aria-current=\"page\">Guides</a><a class=\"ds-nav-btn\" href=\"#\">Get Subdar</a></nav></header>",
+      "css": ":root{--bg:#fbfbfd;--surface:#fff;--ink:#0b0d12;--ink-2:#4a4f5c;--line:#e3e5ec;--brand:#3245cf;--brand-hover:#2636b0;--brand-ink:#f6f7ff;--brand-ink-2:#d5daff;--brand-soft:#eceffe;--device:#0e0f12}.ds-nav{display:flex;align-items:center;gap:2rem;min-height:4rem;padding:0 24px;background:var(--bg,#fbfbfd);border-bottom:1px solid var(--line,#e3e5ec)}.ds-nav-brand{font:800 1.3rem/1 Urbanist,system-ui,sans-serif;letter-spacing:-.02em;color:var(--ink,#0b0d12);text-decoration:none}.ds-nav nav{margin-left:auto;display:flex;align-items:center;gap:1.75rem}.ds-nav nav a{color:var(--ink-2,#4a4f5c);text-decoration:none;font:600 .92rem Manrope,system-ui,sans-serif}.ds-nav nav a:hover,.ds-nav nav a[aria-current]{color:var(--ink,#0b0d12)}.ds-nav nav .ds-nav-btn{color:var(--brand-ink,#f6f7ff);background:var(--brand,#3245cf);padding:.55rem 1.1rem;border-radius:999px;font-weight:700}"
     },
     {
-      "name": "Year-Planner Strip",
+      "name": "Feature Tile with Device",
       "kind": "custom",
-      "refersTo": "day-cell",
-      "description": "Signature: month band plus day cells with a hand-drawn pen circle; hovering the key fades other inks.",
-      "html": "<figure class=\"ds-planner\"><div class=\"ds-months\"><span class=\"ds-mband\">Sep</span><span class=\"ds-day\"><b>1</b></span><span class=\"ds-day\"><b>2</b><svg class=\"ds-ink ds-red\" viewBox=\"0 0 40 40\" style=\"--r:-12deg\"><path d=\"M20 4c9 0 16 7 16 16s-7 16-16 16S4 29 4 20 12 3 22 5\"/></svg></span><span class=\"ds-day ds-we\"><b>3</b><svg class=\"ds-ink ds-blue\" viewBox=\"0 0 40 40\" style=\"--r:6deg\"><path d=\"M20 4c9 0 16 7 16 16s-7 16-16 16S4 29 4 20 12 3 22 5\"/></svg></span><span class=\"ds-day ds-none\"></span></div><ul class=\"ds-key\"><li class=\"ds-k-red\"><strong>Netflix</strong></li><li class=\"ds-k-blue\"><strong>iCloud+</strong></li></ul></figure>",
-      "css": ".ds-planner{margin:0;font-family:var(--body)}.ds-months{display:grid;grid-template-columns:4.25rem repeat(4,2.6rem);border:2px solid var(--ink)}.ds-months>*{border-right:1px solid var(--grid)}.ds-mband{background:var(--ink);color:var(--paper);font:800 1rem/1 var(--head);display:flex;align-items:center;justify-content:center}.ds-day{position:relative;min-height:3.7rem;display:grid;place-items:center}.ds-day b{font:700 .74rem/1 var(--body);color:var(--print)}.ds-we{background:var(--paper-2)}.ds-none{background:repeating-linear-gradient(135deg,transparent 0 6px,var(--grid-soft) 6px 7px)}.ds-ink{position:absolute;left:50%;top:50%;width:3.3rem;height:3.3rem;transform:translate(-50%,-50%) rotate(var(--r,0deg));overflow:visible;pointer-events:none}.ds-ink path{fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;transition:stroke-width .25s cubic-bezier(.16,1,.3,1),opacity .25s}.ds-red{color:var(--red)}.ds-blue{color:var(--blue)}.ds-key{list-style:none;padding:0;display:flex;gap:1.5rem}.ds-planner:has(.ds-k-red:hover) .ds-ink:not(.ds-red) path,.ds-planner:has(.ds-k-blue:hover) .ds-ink:not(.ds-blue) path{opacity:.18}.ds-planner:has(.ds-k-red:hover) .ds-red path,.ds-planner:has(.ds-k-blue:hover) .ds-blue path{stroke-width:4}"
+      "refersTo": "feature-tile",
+      "description": "Signature: a real app screen in a plain dark bezel, cut by the bottom of a 32px white tile.",
+      "html": "<div class=\"ds-tile\"><div class=\"ds-device\"><div class=\"ds-screen\"></div></div></div>",
+      "css": ":root{--bg:#fbfbfd;--surface:#fff;--ink:#0b0d12;--ink-2:#4a4f5c;--line:#e3e5ec;--brand:#3245cf;--brand-hover:#2636b0;--brand-ink:#f6f7ff;--brand-ink-2:#d5daff;--brand-soft:#eceffe;--device:#0e0f12}.ds-tile{background:var(--surface,#fff);border-radius:32px;height:360px;overflow:hidden;display:flex;justify-content:center;padding-top:2.5rem;box-shadow:0 1px 2px rgba(11,13,18,.06),0 4px 12px rgba(11,13,18,.05)}.ds-device{width:200px;border:9px solid var(--device,#0e0f12);border-bottom:0;border-radius:46px 46px 0 0;overflow:hidden;background:var(--device,#0e0f12);box-shadow:0 30px 60px -30px rgba(11,13,18,.35),0 10px 24px -12px rgba(11,13,18,.18)}.ds-screen{aspect-ratio:816/1568;background:linear-gradient(#fff,#eceffe)}"
     },
     {
-      "name": "Ruled Row List",
-      "kind": "custom",
-      "refersTo": "ruled-row",
-      "description": "Feature and privacy lists: ink rule on top, grid lines between rows, pen tick.",
-      "html": "<ul class=\"ds-ruled\"><li><svg viewBox=\"0 0 24 24\"><path d=\"M4 12.5l5 5L20 6.5\"/></svg><h3>No bank login</h3><p>Subdar never connects to your bank.</p></li><li><svg viewBox=\"0 0 24 24\"><path d=\"M4 12.5l5 5L20 6.5\"/></svg><h3>Nothing uploaded</h3><p>Statements are read on your phone.</p></li></ul>",
-      "css": ".ds-ruled{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink);font-family:var(--body)}.ds-ruled li{display:grid;grid-template-columns:1.6rem minmax(0,15rem) minmax(0,1fr);gap:.3rem 1.5rem;padding:1.05rem 0;border-bottom:1px solid var(--grid);align-items:baseline}.ds-ruled svg{width:1.2rem;height:1.2rem;align-self:center;color:var(--ink)}.ds-ruled path{fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}.ds-ruled h3{margin:0;font:800 1.12rem/1.08 var(--head);letter-spacing:-.01em}.ds-ruled p{margin:0;color:var(--ink-2)}"
+      "name": "Plan Card (Pro)",
+      "kind": "card",
+      "refersTo": "plan-card-pro",
+      "description": "Pricing card; Pro fills with indigo.",
+      "html": "<div class=\"ds-plan\"><h3>Pro</h3><p>Every insight and unlimited reminders.</p></div>",
+      "css": ":root{--bg:#fbfbfd;--surface:#fff;--ink:#0b0d12;--ink-2:#4a4f5c;--line:#e3e5ec;--brand:#3245cf;--brand-hover:#2636b0;--brand-ink:#f6f7ff;--brand-ink-2:#d5daff;--brand-soft:#eceffe;--device:#0e0f12}.ds-plan{background:var(--brand,#3245cf);color:var(--brand-ink,#f6f7ff);border:1px solid var(--brand,#3245cf);border-radius:32px;padding:2.25rem;font:400 17px/1.65 Manrope,system-ui,sans-serif}.ds-plan h3{margin:0 0 .4rem;font:800 1.6rem/1.2 Urbanist,system-ui,sans-serif;letter-spacing:-.015em}.ds-plan p{margin:0}"
     },
     {
-      "name": "Printed Table",
-      "kind": "custom",
-      "refersTo": "table-head",
-      "description": "Pricing comparison: ink frame, ink head row, shaded sentence-case group rows.",
-      "html": "<table class=\"ds-plans\"><thead><tr><th>What you get</th><th>Free</th><th>Pro</th></tr></thead><tbody><tr class=\"ds-group\"><th colspan=\"3\">Find</th></tr><tr><th>First statement scan</th><td>Yes</td><td>Yes</td></tr></tbody></table>",
-      "css": ".ds-plans{width:100%;border-collapse:collapse;border:2px solid var(--ink);font-family:var(--body)}.ds-plans th,.ds-plans td{padding:.85rem 1rem;border-bottom:1px solid var(--grid);text-align:left}.ds-plans thead th{background:var(--ink);color:var(--paper);font:800 1.05rem/1.2 var(--head)}.ds-plans td{text-align:center}.ds-group th{background:var(--paper-2);font:700 .92rem/1.3 var(--body);color:var(--print)}"
+      "name": "Guide Card",
+      "kind": "card",
+      "refersTo": "guide-card",
+      "description": "Linked guide card; hairline border turns indigo on hover.",
+      "html": "<a class=\"ds-guide\" href=\"#\"><strong>Find forgotten subscriptions</strong><span>Read three months of statements in ten minutes.</span></a>",
+      "css": ":root{--bg:#fbfbfd;--surface:#fff;--ink:#0b0d12;--ink-2:#4a4f5c;--line:#e3e5ec;--brand:#3245cf;--brand-hover:#2636b0;--brand-ink:#f6f7ff;--brand-ink-2:#d5daff;--brand-soft:#eceffe;--device:#0e0f12}.ds-guide{display:block;padding:1.6rem 1.75rem;background:var(--surface,#fff);border:1px solid var(--line,#e3e5ec);border-radius:20px;color:var(--ink,#0b0d12);text-decoration:none;font:400 17px/1.65 Manrope,system-ui,sans-serif;transition:border-color .2s ease}.ds-guide:hover{border-color:var(--brand,#3245cf)}.ds-guide:focus-visible{outline:2.5px solid var(--brand,#3245cf);outline-offset:3px}.ds-guide strong{display:block;font:800 1.25rem/1.25 Urbanist,system-ui,sans-serif;letter-spacing:-.015em;margin-bottom:.45rem}.ds-guide span{color:var(--ink-2,#4a4f5c)}"
     },
     {
-      "name": "FAQ Row",
+      "name": "Answer Box",
+      "kind": "card",
+      "refersTo": "answer-box",
+      "description": "Indigo-wash panel with the direct answer at the top of a guide.",
+      "html": "<div class=\"ds-answer\"><p>Open the app, go to Account, then Cancel membership.</p></div>",
+      "css": ":root{--bg:#fbfbfd;--surface:#fff;--ink:#0b0d12;--ink-2:#4a4f5c;--line:#e3e5ec;--brand:#3245cf;--brand-hover:#2636b0;--brand-ink:#f6f7ff;--brand-ink-2:#d5daff;--brand-soft:#eceffe;--device:#0e0f12}.ds-answer{background:var(--brand-soft,#eceffe);color:var(--ink,#0b0d12);border-radius:20px;padding:1.3rem 1.5rem;font:400 17px/1.65 Manrope,system-ui,sans-serif}.ds-answer p{margin:0}"
+    },
+    {
+      "name": "FAQ Disclosure",
       "kind": "custom",
       "refersTo": "faq",
-      "description": "Ruled details row with a drawn plus that becomes a minus.",
-      "html": "<details class=\"ds-faq\"><summary>Does Subdar need my bank login?</summary><p>No. It reads a statement you download.</p></details>",
-      "css": ".ds-faq{border-top:2px solid var(--ink);border-bottom:1px solid var(--grid);font-family:var(--body)}.ds-faq summary{list-style:none;cursor:pointer;padding:1.05rem 2.5rem 1.05rem 0;font:800 1.12rem/1.35 var(--head);position:relative}.ds-faq summary::-webkit-details-marker{display:none}.ds-faq summary::after{content:\"\";position:absolute;right:.3rem;top:50%;width:14px;height:14px;margin-top:-7px;background:linear-gradient(var(--ink),var(--ink)) center/100% 2.5px no-repeat,linear-gradient(var(--ink),var(--ink)) center/2.5px 100% no-repeat}.ds-faq[open] summary::after{background:linear-gradient(var(--ink),var(--ink)) center/100% 2.5px no-repeat}.ds-faq summary:hover{color:var(--blue)}.ds-faq summary:focus-visible{outline:2.5px solid var(--blue);outline-offset:3px}.ds-faq p{color:var(--ink-2);padding-bottom:1.2rem;margin:0}"
-    },
-    {
-      "name": "Sticky Note",
-      "kind": "card",
-      "refersTo": "sticky-note",
-      "description": "The one lifted object: rotated yellow note with the closing call to action.",
-      "html": "<div class=\"ds-sticky\"><h2>Subdar is coming to Google Play.</h2><p>Get one email when it launches.</p><a class=\"ds-sticky-btn\" href=\"#\">Email me at launch</a></div>",
-      "css": ".ds-sticky{background:var(--note);color:var(--note-ink);max-width:30rem;padding:2rem 2rem 1.8rem;transform:rotate(-1.4deg);box-shadow:0 14px 22px -12px rgba(20,22,26,.45),0 2px 4px rgba(20,22,26,.12);font-family:var(--body)}.ds-sticky h2{margin:0 0 .7rem;font:800 clamp(1.7rem,3.4vw,2.3rem)/1.08 var(--head);letter-spacing:-.02em}.ds-sticky-btn{display:inline-flex;padding:.9rem 1.4rem;border-radius:3px;font:800 1rem/1.15 var(--body);text-decoration:none;border:2px solid var(--note-ink);background:var(--note-ink);color:var(--note)}.ds-sticky-btn:hover{background:#3245cf;border-color:#3245cf;color:#fff}.ds-sticky-btn:focus-visible{outline:2.5px solid var(--blue);outline-offset:3px}"
+      "description": "Native details with hairline dividers and a drawn plus/minus.",
+      "html": "<details class=\"ds-faq\"><summary>Does Subdar need my bank login?</summary><p>No. It reads statements you export, on your phone.</p></details>",
+      "css": ":root{--bg:#fbfbfd;--surface:#fff;--ink:#0b0d12;--ink-2:#4a4f5c;--line:#e3e5ec;--brand:#3245cf;--brand-hover:#2636b0;--brand-ink:#f6f7ff;--brand-ink-2:#d5daff;--brand-soft:#eceffe;--device:#0e0f12}.ds-faq{border-top:1px solid var(--line,#e3e5ec);border-bottom:1px solid var(--line,#e3e5ec);font:400 17px/1.65 Manrope,system-ui,sans-serif}.ds-faq summary{list-style:none;cursor:pointer;padding:1.25rem 2.5rem 1.25rem 0;font:700 1.1rem/1.4 Manrope,system-ui,sans-serif;position:relative;color:var(--ink,#0b0d12)}.ds-faq summary::-webkit-details-marker{display:none}.ds-faq summary::after{content:'';position:absolute;right:.25rem;top:50%;width:14px;height:14px;transform:translateY(-50%);background:linear-gradient(#4a4f5c,#4a4f5c) center/100% 2px no-repeat,linear-gradient(#4a4f5c,#4a4f5c) center/2px 100% no-repeat}.ds-faq[open] summary::after{background:linear-gradient(#4a4f5c,#4a4f5c) center/100% 2px no-repeat}.ds-faq summary:hover{color:var(--brand,#3245cf)}.ds-faq p{color:var(--ink-2,#4a4f5c);margin:0;padding-bottom:1.25rem}"
     }
   ],
   "narrative": {
-    "northStar": "The Wall Planner",
-    "overview": "A subscription is a pen mark that lands on the same day every month. The whole site is one matte planner card: a printed cyan-blue day grid, ink-black headings and month bands, and hand-drawn pen circles that line up in columns so the repeat is visible before any copy explains it. Every section is another page of the same planner: ruled rows, printed tables, a lined notes page, and one yellow sticky note at the close.\n\nDensity is a printed object's density: square corners, 2px ink rules between sections, 1px blue grid lines inside them, tabular figures everywhere. Nothing floats, glows or gradients; depth exists only where a real object would lift off the paper (the sticky note). The dark scheme is the same planner read at night: charcoal card, dim blue grid, brighter inks. Light is the primary rendition.\n\nThe build replaced a rejected generic SaaS look; it refuses the category's centred headline, phone mock-up hero and feature-card rows.",
+    "northStar": "The Product Is the Picture",
+    "overview": "Subdar's site is the category standard for a consumer finance app, executed at the craft level of Copilot Money, Revolut and Apple product pages. The real app screens, shown large in plain dark device frames, do the persuading; everything around them is quiet near-white paper, grey bands, and dark ink. One brand indigo carries every action and appears as a full-bleed block exactly once on the home page.\n\nDensity is low and generous: centred hero, alternating text-and-screen feature rows, wide section padding, a narrow reading column for guides, support and privacy. Type is a tight, heavy geometric display (Urbanist 800) over a calm humanist body (Manrope). The system follows the operating system's light or dark scheme with a full token override; nothing else changes between schemes.\n\nThe user rejected two earlier worlds (including the wall-planner) for not looking professional or modern. Decoration that stands in for the product is out: no planner motifs, mascots, gradient blobs or icon-tile grids.",
     "keyCharacteristics": [
-      "Planner grid as structure: months as rows, days 1 to 31 as columns, 2.2rem cells.",
-      "Four pen inks, one per subscription, fixed across the whole site.",
-      "Ink-black rules (2px) frame; printed-blue lines (1px) divide.",
-      "Square, printed forms; the only radius is a 3px button corner.",
-      "One soft shadow, on the one sticky note."
+      "Real app screens in plain dark bezels, cut by the bottom edge of their stage or tile.",
+      "One indigo, used for actions and one brand block; everything else is neutral.",
+      "Heavy, tight Urbanist headlines; Manrope body at 17px / 1.65.",
+      "Pill buttons, 20px cards, 32px stages, soft diffuse shadows.",
+      "Automatic dark scheme through token overrides only."
     ],
     "rules": [
       {
-        "name": "The One Pen Per Subscription Rule",
-        "body": "Red, green, blue and amber each belong to one subscription and keep it on every page. Never use a pen ink as decoration or as a second meaning.",
+        "name": "The One Indigo Rule",
+        "body": "Indigo is the only chromatic colour on the site. It marks actions, and it floods a full section once per page at most (the privacy block). There is no secondary or tertiary accent.",
         "section": "colors"
       },
       {
-        "name": "The Chroma Carries Meaning Rule",
-        "body": "Chromatic colour appears only as subscription ink, as blue for interaction, or as the yellow of the note. Structure is ink, paper and printed blue. (The direction contract said colour lives only in ink marks; the build also uses blue for links and focus, and that is the recorded rule.)",
+        "name": "The Token-Only Dark Rule",
+        "body": "Dark mode is achieved entirely by overriding custom properties on `:root`. Components never carry their own dark-mode styles.",
         "section": "colors"
       },
       {
-        "name": "The Tabular Figures Rule",
-        "body": "`font-variant-numeric: tabular-nums` is set on body; every price, date and day number aligns in columns.",
+        "name": "The Heavy Head Rule",
+        "body": "Every heading is Urbanist 800 with negative tracking and `text-wrap: balance`. There is no light or italic display style.",
         "section": "typography"
       },
       {
-        "name": "The Printed Caps Rule",
-        "body": "Uppercase tracked type is reserved for printed planner bands (month names, table group rows). It never sits above a heading as a label.",
+        "name": "The No Kicker Rule",
+        "body": "Headings stand alone. No eyebrow or uppercase label sits above them.",
         "section": "typography"
       },
       {
-        "name": "The Paper Is Flat Rule",
-        "body": "Nothing printed on the planner casts a shadow. Only an object stuck onto it (the note) lifts.",
+        "name": "The Shadows Are for Hardware Rule",
+        "body": "The large shadow belongs to device frames; cards and panels use a hairline border or a tonal step instead.",
         "section": "elevation"
       }
     ],
     "dos": [
-      "**Do** frame and separate with 2px Ink Black rules and divide inside with 1px Printed Grid Blue lines.",
-      "**Do** keep each subscription in its one pen colour everywhere it appears (Netflix red, Spotify green, iCloud blue, Gym amber in the demo).",
-      "**Do** rotate each hand-drawn circle slightly with its own `--r` so the marks read as handwriting.",
-      "**Do** set every number in tabular figures.",
-      "**Do** give every colour token its `-night` counterpart; the dark scheme is the same planner, not a different theme.",
-      "**Do** keep blue as the single interactive accent: link underline, hover, focus ring."
+      "**Do** let a real app screen in a plain dark device frame carry every product claim, cut by the bottom of its stage or tile.",
+      "**Do** use Statement Indigo for actions and at most one full-bleed brand block per page.",
+      "**Do** set headings in Urbanist 800 with -0.03em tracking (-0.015em at title size) and balanced wrapping.",
+      "**Do** route every colour through the `:root` custom properties so the dark scheme follows automatically.",
+      "**Do** use pill buttons, 20px cards and 32px stages; reserve the large shadow for device frames."
     ],
     "donts": [
-      "**Don't** use a centred hero headline, a phone mock-up hero or rows of feature cards.",
-      "**Don't** round frames, tables or boxes; only buttons (3px) and the app icon (8px) have corners.",
-      "**Don't** add shadows to anything printed on the page; the sticky note is the only lifted object, and there is one.",
-      "**Don't** animate the circles drawing on; captures, crawlers and background tabs froze it half-drawn, so they ship as static ink.",
-      "**Don't** use a pen ink for decoration, status or emphasis unrelated to its subscription.",
-      "**Don't** set any label in tracked capitals, month bands included; labels are the body face, a step smaller, sentence case."
+      "**Don't** add decoration that stands in for the product: no planner motifs, mascots, gradient blobs or icon-tile grids.",
+      "**Don't** draw fake browser or OS chrome around app screens.",
+      "**Don't** introduce a second accent colour.",
+      "**Don't** put eyebrow or kicker labels above headings.",
+      "**Don't** load third-party fonts, scripts or analytics; fonts are self-hosted."
     ]
   }
 }

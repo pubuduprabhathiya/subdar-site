@@ -1,1 +1,1 @@
-exclude: [PRODUCT.md, DESIGN.md, tools]
+exclude: [PRODUCT.md, DESIGN.md, tools, "img/*.json"]
