@@ -136,7 +136,11 @@ def page(s, related, header, footer):
                  '</ul>']
 
     labels, helps = [], 0
-    for u in dict.fromkeys(s["sources"][:4]):  # each link gets its own words (WCAG 2.4.4)
+    # sources also holds price-check pages (pricing, App Store listings); only the cancel and refund hosts' pages say how to cancel.
+    hosts = {urlparse(u).netloc for u in (s["cancelUrl"], s.get("refundUrl")) if u}
+    helpish = re.compile(r"help|support|faq|cancel|knowledge", re.I)
+    keep = [u for u in s["sources"] if urlparse(u).netloc in hosts or helpish.search(urlparse(u).netloc + urlparse(u).path)]
+    for u in dict.fromkeys(keep[:4]):  # each link gets its own words (WCAG 2.4.4)
         if u == s["cancelUrl"]:
             labels.append((u, "cancel page"))
         elif u == s.get("refundUrl"):
